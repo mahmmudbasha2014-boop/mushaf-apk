@@ -21,18 +21,18 @@ LOCALE before en-US
 LOCALE after ar-EG cfg 
 SHOT 00_launch_15s mean 232.1 ink(<100) 0.0318 white(>235) 0.581
 SHOT 00_launch_25s mean 232.1 ink(<100) 0.0318 white(>235) 0.581
-TEXTS launch ['١١:٢٨', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS launch ['سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد', '١١:٣٥']
 HIER <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
 <hierarchy rotation="0">
-  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,136]" drawing-order="0" hint="" display-id="0">
-    <node index="0" text="" resource-id="com.android.systemui:id/status_bar_launch_animation_container" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,136]" drawing-order="1" hint="" display-id="0" />
-    <node index="1" text="" resource-id="com.android.systemui:id/status_bar_container" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,136]" drawing-order="2" hint="" display-id="0">
-      <node index="0" text="" resource-id="com.android.systemui:id/status_bar" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,136]" drawing-order="1" hint="" display-id="0">
-        <node index="0" text="" resource-id="com.android.systemui:id/status_bar_contents" class="android.widget.LinearLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[153,0][1030,136]" drawing-order="2" hint="" display-id="0">
-          <node index="0" text="" resource-id="com.android.systemui:id/status_bar_start_side_container" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[592,6][1008,136]" drawing-order="1" hint="" display-id="0">
-            <node index="0" text="" resource-id="com.android.systemui:id/status_bar_start_side_content" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2340]" drawing-order="0" hint="" display-id="0">
+    <node index="0" text="" resource-id="" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2274]" drawing-order="1" hint="" display-id="0">
+      <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="2" hint="" display-id="0">
+        <node index="0" text="" resource-id="com.instinct.mushaf:id/action_bar_root" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="1" hint="" display-id="0">
+          <node index="0" text="" resource-id="android:id/content" class="android.widget.FrameLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="2" hint="" display-id="0">
+            <node index="0" text="" resource-id="com.instinct.mushaf:id/root" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="1" hint="" display-id="0">
+              <node index="0" text="" resource-id="com.instinct.mushaf:id/topBar" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" sel
 SHOT 00_launch mean 232.1 ink(<100) 0.0318 white(>235) 0.581
-TEXTS launch ['١١:٢٨', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS launch ['سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد', '١١:٣٥']
 FAIL goto80 Exception('no page row 80')
 SHOT page_080 mean 240.3 ink(<100) 0.0244 white(>235) 0.946
 FAIL goto166 Exception('no page row 166')
@@ -49,11 +49,11 @@ OK flip [(True, None), (True, None), (True, None)]
 SHOT after_flip mean 238.2 ink(<100) 0.0481 white(>235) 0.825
 OK night_on 
 SHOT night_on mean 22.7 ink(<100) 0.9584 white(>235) 0.000
-TEXTS night ['١١:٣٣', 'سورة النِّسَاءِ', '٨٠', 'الجزء الرابع', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS night ['سورة النِّسَاءِ', '٨٠', 'الجزء الرابع', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد', '١١:٣٩']
 OK night_off 
 SHOT night_off mean 238.2 ink(<100) 0.0481 white(>235) 0.825
 SHOT menu mean 195.5 ink(<100) 0.0307 white(>235) 0.365
-TEXTS menu ['حفظ علامة القراءة هنا', 'الذهاب إلى علامة القراءة', 'الوضع الليلي', 'درجة سطوع الشاشة', 'القارئ', 'حول التطبيق', '١١:٣٣']
+TEXTS menu ['حفظ علامة القراءة هنا', 'الذهاب إلى علامة القراءة', 'الوضع الليلي', 'درجة سطوع الشاشة', 'القارئ', 'حول التطبيق', '١١:٣٩']
 OK menu 
 GRID entry not found
 LOGFILE 
