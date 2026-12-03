@@ -1,420 +1,314 @@
-12-03 11:51:53.459  7524  7524 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-03 11:51:53.469  7524  7524 I AndroidRuntime: Using default boot image
-12-03 11:51:53.469  7524  7524 I AndroidRuntime: Leaving lock profiling enabled
-12-03 11:51:53.611  7524  7524 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
-12-03 11:51:53.692  7524  7524 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
-12-03 11:51:53.696  7524  7524 W Monkey  : args: [-p, com.instinct.mushaf, -c, android.intent.category.LAUNCHER, 1]
-12-03 11:51:53.697  7524  7524 W Monkey  :  arg: "com.instinct.mushaf"
-12-03 11:51:53.698  7524  7524 W Monkey  : data="com.instinct.mushaf"
-12-03 11:51:53.767  4121  4554 V SplashScreenExceptionList: SplashScreen checking exception for package com.instinct.mushaf (target sdk:33) -> false
-12-03 11:51:53.778  4121  4554 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.instinct.mushaf/.MainActivity} with LAUNCH_MULTIPLE from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
-12-03 11:51:53.772  4314  4343 V WindowManagerShell: Transition requested: android.os.BinderProxy@86d5cfc TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=7 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.instinct.mushaf/.MainActivity } baseActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} topActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} origActivity=null realActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} numActivities=1 lastActiveTime=92632 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@fcd8f85} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{21ed1da com.instinct.mushaf.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-12-03 11:51:53.820  4121  4153 I ActivityManager: Start proc 7545:com.instinct.mushaf/u0a192 for next-top-activity {com.instinct.mushaf/com.instinct.mushaf.MainActivity}
-12-03 11:51:53.821  4121  4183 D CoreBackPreview: Window{17395f u0 Splash Screen com.instinct.mushaf}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7508262, mPriority=0, mIsAnimationCallback=false}
-12-03 11:51:53.822  7524  7524 I AndroidRuntime: VM exiting with result code 0.
-12-03 11:51:54.053  4121  4138 V WindowManager: Sent Transition #5 createdAt=١٢-٠٣ ١١:٥١:٥٣.٧٤٥ via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=7 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.instinct.mushaf/.MainActivity } baseActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} topActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} origActivity=null realActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} numActivities=1 lastActiveTime=92632 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{20e1986 Task{3008c13 #7 type=standard A=10192:com.instinct.mushaf}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{f6be247 com.instinct.mushaf.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-12-03 11:51:54.053  4121  4138 V WindowManager:     info={id=5 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{20e1986 Task{3008c13 #7 type=standard A=10192:com.instinct.mushaf}}} m=OPEN f=NONE leash=Surface(name=Task=7)/@0x7c90a6b sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0},{WCT{RemoteToken{9cb2a74 Task{ad1dd5e #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x75cfa11 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
-12-03 11:51:54.534  7545  7545 D nativeloader: Configuring clns-6 for other apk /data/app/~~Vjtqj3SVtS8l-CThOc7dlw==/com.instinct.mushaf-5mNyv41dUJM3fRtj8OXUQA==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~Vjtqj3SVtS8l-CThOc7dlw==/com.instinct.mushaf-5mNyv41dUJM3fRtj8OXUQA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.instinct.mushaf
-12-03 11:51:54.570  7545  7545 V GraphicsEnvironment: ANGLE GameManagerService for com.instinct.mushaf: false
-12-03 11:51:54.571  7545  7545 V GraphicsEnvironment: com.instinct.mushaf is not listed in per-application setting
-12-03 11:51:54.693  7545  7545 W OpenGLRenderer: Unknown dataspace 0
-12-03 11:51:54.720  4121  5860 D CoreBackPreview: Window{50a42ca u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d5a2eed, mPriority=0, mIsAnimationCallback=false}
-12-03 11:51:54.780  7545  7563 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
-12-03 11:51:54.834   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-12-03 11:51:54.998     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
-12-03 11:51:55.300  4121  4138 I ActivityTaskManager: Displayed com.instinct.mushaf/.MainActivity for user 0: +1s525ms
-12-03 11:51:55.309  4121  5134 I ImeTracker: com.instinct.mushaf:5ab81fb6: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-12-03 11:51:55.309  4121  5134 I ImeTracker: com.instinct.mushaf:5ab81fb6: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-03 11:51:55.338  4121  5859 W InputManager-JNI: Input channel object '17395f Splash Screen com.instinct.mushaf (client)' was disposed without first being removed with the input manager!
-12-03 11:51:55.339  4121  5883 D CoreBackPreview: Window{17395f u0 Splash Screen com.instinct.mushaf EXITING}: Setting back callback null
-12-03 11:51:55.349  4907  4907 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
-12-03 11:51:57.287  4121  4183 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:51:57.343  6909  6947 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 160470969
-12-03 11:51:57.508     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:51:57.692  4506  7164 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:51:57.693  4506  7164 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:51:57.718  4121  4638 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:51:57.897     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:51:57.739  6909  6947 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 251677100
-12-03 11:51:57.891  4506  7233 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:51:57.892  4506  7233 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 1
-12-03 11:51:57.946  4506  7233 D SettingsSliceProvider: content://com.android.settings.slices/action/hardware_info_device_model loaded from cache
-12-03 11:51:58.414  5043  7585 W libc    : Access denied finding property "ro.hardware.chipname"
-12-03 11:51:59.192  4832  7075 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= LOW_LATENCY, filters size = 5 [CONTEXT service_id=49 ]
-12-03 11:51:59.748  4121  4134 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:51:59.919     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:51:59.754  6909  6958 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 21925499
-12-03 11:52:00.360  4121  4938 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:52:00.531     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:52:00.365  6909  6958 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 104872150
-12-03 11:52:05.198  4832  7075 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
-12-03 11:52:05.843  4504  4504 D CarrierSvcBindHelper: onHandleForceStop: [com.instinct.mushaf]
-12-03 11:52:06.490  7782  7782 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-03 11:52:07.021  5043  6358 I Icing   : doRemovePackageData com.instinct.mushaf
-12-03 11:52:07.142  4121  4935 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:52:07.407     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:52:07.251  6909  6958 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 212303661
-12-03 11:52:07.448  4438  4438 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_DATA_CLEARED for com.instinct.mushaf for u0
-12-03 11:52:07.721  4995  5562 D MediaProvider: Deleted 0 Android/media items belonging to com.instinct.mushaf on /data/user/0/com.google.android.providers.media.module/databases/external.db
-12-03 11:52:07.722  4995  5562 D MediaGrants: Removed 0 media_grants for 0 user for com.instinct.mushaf. Reason: Package orphaned
-12-03 11:52:08.944   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-12-03 11:52:09.110     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
-12-03 11:52:09.014  7489  7942 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
-12-03 11:52:09.729  7299  7930 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@205b58a
-12-03 11:52:10.234  4506  4808 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:10.234  4506  4808 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:52:10.234  4506  4808 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:52:10.234  4506  4808 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getDynamicRawDataToIndex(BaseSearchIndexProvider.java:87)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getDynamicSearchIndexableRawData(SettingsSearchIndexablesProvider.java:379)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryDynamicRawData(SettingsSearchIndexablesProvider.java:180)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:133)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:52:10.235  4506  4808 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:52:10.407  4506  4808 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:52:10.465  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:10.465  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:52:10.465  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:52:10.465  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:52:10.474  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:52:10.506  4506  4808 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:10.680  4506  4808 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-03 11:52:10.755  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:52:11.056  7958  7958 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-03 11:52:11.106  4506  4550 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:11.107  4506  4550 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:11.107  4506  4550 D FaceSettings: Get non indexable keys. isFaceHardwareDetected: true, size:12
-12-03 11:52:11.723  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-03 11:52:15.779  4121  4138 I ServiceWatcher: [HardwareActivityRecognitionProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
-12-03 11:52:15.780  4121  4934 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 80980ms for connection
-12-03 11:52:15.843  8050  8050 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-03 11:52:16.083  4121  4138 I ServiceWatcher: [HardwareActivityRecognitionProxy] connected to {com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService}
-12-03 11:52:16.264  8113  8113 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-03 11:52:17.322  8255  8255 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-03 11:52:18.163  8050  8217 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= LOW_LATENCY, filters size = 5 [CONTEXT service_id=49 ]
-12-03 11:52:18.797  4121  5678 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:52:19.002     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:52:18.838  6909  6947 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 63905456
-12-03 11:52:19.483  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:19.483  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:19.483  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:19.483  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:19.782  7489  8371 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f02d; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:52:19.783  7489  8371 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:52:19.909  7489  8372 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f02d; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:52:19.909  7489  8372 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:52:20.071  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:20.071  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:20.312  7489  8379 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f02d; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:52:20.316  7489  8379 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:52:23.595  4121  4715 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:52:23.767     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:52:23.601  6909  6958 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 250485327
-12-03 11:52:23.955  8113  8190 W libc    : Access denied finding property "ro.hardware.chipname"
-12-03 11:52:24.167  8050  8217 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
-12-03 11:52:24.403  8050  8217 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= LOW_LATENCY, filters size = 5 [CONTEXT service_id=49 ]
-12-03 11:52:24.631  4121  4377 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:52:24.803     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:52:24.638  6909  6958 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 155305402
-12-03 11:52:25.524  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:25.524  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:25.525  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:25.525  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:28.267  4506  7163 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:28.267  4506  7163 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:52:28.267  4506  7163 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:52:28.267  4506  7163 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getDynamicRawDataToIndex(BaseSearchIndexProvider.java:87)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getDynamicSearchIndexableRawData(SettingsSearchIndexablesProvider.java:379)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryDynamicRawData(SettingsSearchIndexablesProvider.java:180)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:133)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:52:28.270  4506  7163 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:52:28.331  4506  7163 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:52:28.353  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:28.353  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:52:28.353  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:52:28.353  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:52:28.354  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:52:28.366  4506  7163 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:28.385  4506  7163 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-03 11:52:28.443  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:52:28.504  4506  7170 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:28.505  4506  7170 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:28.505  4506  7170 D FaceSettings: Get non indexable keys. isFaceHardwareDetected: true, size:12
-12-03 11:52:29.135  4121  6022 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:52:29.141  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-03 11:52:29.330     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:52:29.166  6909  6958 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 193694817
-12-03 11:52:30.388  8050  8217 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
-12-03 11:52:30.697  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:30.697  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:36.294  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:36.294  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:37.205  4506  7234 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:37.207  4506  7234 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 2
-12-03 11:52:37.212  4506  4536 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:42.194  4065  8936 D <redacted>: threadLoop: entering standby, frames: 262208
-12-03 11:52:43.294  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:43.294  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:52.155  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:52.155  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:52:52.155  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:52:52.155  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getDynamicRawDataToIndex(BaseSearchIndexProvider.java:87)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getDynamicSearchIndexableRawData(SettingsSearchIndexablesProvider.java:379)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryDynamicRawData(SettingsSearchIndexablesProvider.java:180)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:133)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:52:52.157  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:52:52.168  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:52:52.186  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:52:52.186  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:52:52.186  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:52:52.186  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:52:52.187  4506  9007 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:52:52.188  4506  4550 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:52:52.214  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:52:52.217  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-03 11:52:52.242  4506  4550 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:52.243  4506  4550 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:52:52.243  4506  4550 D FaceSettings: Get non indexable keys. isFaceHardwareDetected: true, size:12
-12-03 11:52:52.327  5114  9096 I WebViewFactory: Loading com.google.android.webview version 113.0.5672.136 (code 567263637)
-12-03 11:52:52.330  5114  9096 D nativeloader: Configuring clns-9 for other apk /data/app/~~nwHlgUNwuRppxJfFj_snZA==/com.google.android.trichromelibrary_567263637-V1oJc0tCLr5g1uOF2jiqHg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~f9ZAJAExAxecx0IKLMWTxg==/com.google.android.webview-Ugtwj9kWeOCQ5rNL9lMWvA==/lib/x86_64:/data/app/~~f9ZAJAExAxecx0IKLMWTxg==/com.google.android.webview-Ugtwj9kWeOCQ5rNL9lMWvA==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~nwHlgUNwuRppxJfFj_snZA==/com.google.android.trichromelibrary_567263637-V1oJc0tCLr5g1uOF2jiqHg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
-12-03 11:52:52.332  5114  9096 D nativeloader: Configuring clns-10 for other apk /data/app/~~f9ZAJAExAxecx0IKLMWTxg==/com.google.android.webview-Ugtwj9kWeOCQ5rNL9lMWvA==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~f9ZAJAExAxecx0IKLMWTxg==/com.google.android.webview-Ugtwj9kWeOCQ5rNL9lMWvA==/lib/x86_64:/data/app/~~f9ZAJAExAxecx0IKLMWTxg==/com.google.android.webview-Ugtwj9kWeOCQ5rNL9lMWvA==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~nwHlgUNwuRppxJfFj_snZA==/com.google.android.trichromelibrary_567263637-V1oJc0tCLr5g1uOF2jiqHg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
-12-03 11:52:52.430  5114  9102 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed_new"
-12-03 11:52:52.432  5114  9102 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed"
-12-03 11:52:52.797  4506  4550 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-03 11:52:53.134  9183  9183 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-03 11:52:59.225  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:52:59.225  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:52:59.338  4121  4134 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:52:59.584     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:52:59.489  6909  6947 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 119710836
-12-03 11:53:01.342  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:53:01.342  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:53:02.014  4121  6022 D CoreBackPreview: Window{4d3648e u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bce63c1, mPriority=0, mIsAnimationCallback=false}
-12-03 11:53:03.364  4121  5860 D CoreBackPreview: Window{4d3648e u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback null
-12-03 11:53:03.366  4121  6022 W InputManager-JNI: Input channel object '4d3648e com.instinct.mushaf/com.instinct.mushaf.MainActivity (client)' was disposed without first being removed with the input manager!
-12-03 11:53:03.390  4121  6022 I ImeTracker: com.instinct.mushaf:13814882: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
-12-03 11:53:03.391  4121  6022 I ImeTracker: com.instinct.mushaf:13814882: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-03 11:53:03.396  4907  4907 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
-12-03 11:53:06.457  4065  8936 D <redacted>: threadLoop: entering standby, frames: 479808
-12-03 11:53:07.517  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:53:07.517  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:53:07.857  7489  9416 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f7af; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:53:07.860  7489  9416 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2113a; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(48, 341 - 1042, 2041); boundsInWindow: Rect(48, 341 - 1042, 2041); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:53:07.860  7489  9416 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fb70; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(1128, 341 - 1080, 2041); boundsInWindow: Rect(1128, 341 - 1080, 2041); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:53:07.861  7489  9416 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-12-03 11:53:08.295  4121  4934 D CoreBackPreview: Window{9c28efa u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b973bdd, mPriority=0, mIsAnimationCallback=false}
-12-03 11:53:09.667  4121  5134 W InputManager-JNI: Input channel object '9c28efa com.instinct.mushaf/com.instinct.mushaf.MainActivity (client)' was disposed without first being removed with the input manager!
-12-03 11:53:09.670  4121  5860 D CoreBackPreview: Window{9c28efa u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity EXITING}: Setting back callback null
-12-03 11:53:09.732  4121  4135 I ImeTracker: com.instinct.mushaf:c557f369: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
-12-03 11:53:09.733  4121  4135 I ImeTracker: com.instinct.mushaf:c557f369: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-03 11:53:09.734  4907  4907 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
-12-03 11:53:12.771  4065  8936 D <redacted>: threadLoop: entering standby, frames: 698496
-12-03 11:53:13.908  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:53:13.908  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:53:14.614  4121  4135 D CoreBackPreview: Window{7aed355 u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b3512a4, mPriority=0, mIsAnimationCallback=false}
-12-03 11:53:15.737  7489  7499 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
-12-03 11:53:15.737  7489  7499 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
-12-03 11:53:17.660  4065  8936 D <redacted>: threadLoop: entering standby, frames: 846464
-12-03 11:53:17.771  4121  4134 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
-12-03 11:53:17.982     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-03 11:53:17.818  8113  9445 W libc    : Access denied finding property "ro.hardware.chipname"
-12-03 11:53:17.824  6909  6947 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 267099619
-12-03 11:53:23.858  4121  5134 D CoreBackPreview: Window{7aed355 u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback null
-12-03 11:53:23.859  4121  4134 W InputManager-JNI: Input channel object '7aed355 com.instinct.mushaf/com.instinct.mushaf.MainActivity (client)' was disposed without first being removed with the input manager!
-12-03 11:53:23.896  4121  5134 I ImeTracker: com.instinct.mushaf:d52ca82: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
-12-03 11:53:23.897  4121  5134 I ImeTracker: com.instinct.mushaf:d52ca82: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-03 11:53:23.901  4907  4907 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
-12-03 11:53:25.483  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:53:25.483  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:53:25.483  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:53:25.483  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getDynamicRawDataToIndex(BaseSearchIndexProvider.java:87)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getDynamicSearchIndexableRawData(SettingsSearchIndexablesProvider.java:379)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryDynamicRawData(SettingsSearchIndexablesProvider.java:180)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:133)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:53:25.484  4506  7170 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:53:25.496  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:53:25.510  4506  7170 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:53:25.528  4506  7170 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-03 11:53:25.569  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-03 11:53:25.569  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-03 11:53:25.569  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-03 11:53:25.569  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-03 11:53:25.570  4506  9007 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-03 11:53:25.614  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
-12-03 11:53:25.675  4506  9007 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:53:25.675  4506  9007 D FaceSettings: FaceManager is not null. Hardware detected: true
-12-03 11:53:25.675  4506  9007 D FaceSettings: Get non indexable keys. isFaceHardwareDetected: true, size:12
-12-03 11:53:26.342  4506  9007 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-03 12:31:08.286  4454  4454 D CarrierSvcBindHelper: onHandleForceStop: [com.instinct.mushaf]
+12-03 12:31:08.410  7862  7862 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-03 12:31:08.415  7862  7862 I AndroidRuntime: Using default boot image
+12-03 12:31:08.415  7862  7862 I AndroidRuntime: Leaving lock profiling enabled
+12-03 12:31:08.519  7862  7862 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-03 12:31:08.575  7862  7862 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-03 12:31:08.576  7862  7862 W Monkey  : args: [-p, com.instinct.mushaf, -c, android.intent.category.LAUNCHER, 1]
+12-03 12:31:08.576  7862  7862 W Monkey  :  arg: "com.instinct.mushaf"
+12-03 12:31:08.577  7862  7862 W Monkey  : data="com.instinct.mushaf"
+12-03 12:31:08.609  4073  6243 V SplashScreenExceptionList: SplashScreen checking exception for package com.instinct.mushaf (target sdk:33) -> false
+12-03 12:31:08.615  4774  4791 V WindowManagerShell: Transition requested: android.os.BinderProxy@b7868f8 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.instinct.mushaf/.MainActivity } baseActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} topActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} origActivity=null realActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} numActivities=1 lastActiveTime=76887 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@a1071d1} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{4545436 com.instinct.mushaf.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-03 12:31:08.618  4073  6243 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.instinct.mushaf/.MainActivity} with LAUNCH_MULTIPLE from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+12-03 12:31:08.635  4073  4107 I ActivityManager: Start proc 7882:com.instinct.mushaf/u0a192 for next-top-activity {com.instinct.mushaf/com.instinct.mushaf.MainActivity}
+12-03 12:31:08.651  7862  7862 I AndroidRuntime: VM exiting with result code 0.
+12-03 12:31:08.739  7882  7882 D nativeloader: Configuring clns-6 for other apk /data/app/~~0KO73zQM5My_y2SQDe9Fpg==/com.instinct.mushaf-qvd0t9HUBDHOKPMDNonSOw==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~0KO73zQM5My_y2SQDe9Fpg==/com.instinct.mushaf-qvd0t9HUBDHOKPMDNonSOw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.instinct.mushaf
+12-03 12:31:08.759  4073  4086 D CoreBackPreview: Window{da093f8 u0 Splash Screen com.instinct.mushaf}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f46f7a4, mPriority=0, mIsAnimationCallback=false}
+12-03 12:31:08.772  7882  7882 V GraphicsEnvironment: ANGLE GameManagerService for com.instinct.mushaf: false
+12-03 12:31:08.772  7882  7882 V GraphicsEnvironment: com.instinct.mushaf is not listed in per-application setting
+12-03 12:31:09.006  4073  4090 V WindowManager: Sent Transition #8 createdAt=١٢-٠٣ ١٢:٣١:٠٨.٦٠٠ via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.instinct.mushaf/.MainActivity } baseActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} topActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} origActivity=null realActivity=ComponentInfo{com.instinct.mushaf/com.instinct.mushaf.MainActivity} numActivities=1 lastActiveTime=76887 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9786fe9 Task{7b4d87b #10 type=standard A=10192:com.instinct.mushaf}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{196d46e com.instinct.mushaf.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-03 12:31:09.006  4073  4090 V WindowManager:     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{9786fe9 Task{7b4d87b #10 type=standard A=10192:com.instinct.mushaf}}} m=OPEN f=NONE leash=Surface(name=Task=10)/@0xdbf1804 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0},{WCT{RemoteToken{d06270f Task{939ef20 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x7881b37 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+12-03 12:31:09.374  7882  7882 W OpenGLRenderer: Unknown dataspace 0
+12-03 12:31:09.391  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:09.391  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
+12-03 12:31:09.391  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
+12-03 12:31:09.391  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
+12-03 12:31:09.397  4073  5838 D CoreBackPreview: Window{975319 u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@252390, mPriority=0, mIsAnimationCallback=false}
+12-03 12:31:09.439  7882  7900 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getDynamicRawDataToIndex(BaseSearchIndexProvider.java:87)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getDynamicSearchIndexableRawData(SettingsSearchIndexablesProvider.java:379)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryDynamicRawData(SettingsSearchIndexablesProvider.java:180)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:133)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-03 12:31:09.473  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-03 12:31:09.488  4458  4486 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:09.488  4458  4486 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
+12-03 12:31:09.488  4458  4486 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
+12-03 12:31:09.488  4458  4486 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-03 12:31:09.489  4458  4486 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-03 12:31:09.495  4458  4480 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:09.521  4458  4486 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:09.709     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-03 12:31:09.522  4458  4486 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:09.522  4458  4486 D FaceSettings: Get non indexable keys. isFaceHardwareDetected: true, size:12
+12-03 12:31:09.525   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-03 12:31:09.530  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-03 12:31:09.554  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-03 12:31:09.556  4458  4486 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-03 12:31:09.595  4458  4486 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-03 12:31:09.808  4073  4090 I ActivityTaskManager: Displayed com.instinct.mushaf/.MainActivity for user 0: +1s199ms
+12-03 12:31:09.963  4073  4101 W InputManager-JNI: Input channel object 'da093f8 Splash Screen com.instinct.mushaf (client)' was disposed without first being removed with the input manager!
+12-03 12:31:09.970  4073  4252 D CoreBackPreview: Window{da093f8 u0 Splash Screen com.instinct.mushaf EXITING}: Setting back callback null
+12-03 12:31:10.059  4073  4765 I ImeTracker: com.instinct.mushaf:3028f16e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-03 12:31:10.059  4073  4765 I ImeTracker: com.instinct.mushaf:3028f16e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 12:31:10.109  5091  5091 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
+12-03 12:31:10.353  7925  7925 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-03 12:31:10.803  4458  7291 D SettingsSliceProvider: content://com.android.settings.slices/action/hardware_info_device_model loaded from cache
+12-03 12:31:10.844  4364  4364 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_DATA_CLEARED for com.instinct.mushaf for u0
+12-03 12:31:10.885   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-03 12:31:10.968  4458  7252 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:10.995  5153  5893 D MediaProvider: Deleted 0 Android/media items belonging to com.instinct.mushaf on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-03 12:31:10.996  5153  5893 D MediaGrants: Removed 0 media_grants for 0 user for com.instinct.mushaf. Reason: Package orphaned
+12-03 12:31:11.043  4774  4799 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-03 12:31:11.054  4774  4799 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-03 12:31:11.741  4774  4799 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-03 12:31:11.784  4774  4799 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-03 12:31:12.115  5124  6574 I Icing   : doRemovePackageData com.instinct.mushaf
+12-03 12:31:14.139  4073  7483 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 80981ms for connection
+12-03 12:31:14.153  4073  4090 I ServiceWatcher: [HardwareActivityRecognitionProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
+12-03 12:31:14.261  8160  8160 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-03 12:31:14.288  8175  8175 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-03 12:31:14.728  4073  4090 I ServiceWatcher: [HardwareActivityRecognitionProxy] connected to {com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService}
+12-03 12:31:14.863  4020  8064 D <redacted>: threadLoop: entering standby, frames: 151232
+12-03 12:31:15.882  8160  8383 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= LOW_LATENCY, filters size = 5 [CONTEXT service_id=49 ]
+12-03 12:31:15.920  8410  8410 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:<redacted>:<redacted>:<redacted>:android.hardware.graphics.composer3-V1-ndk.so:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:<redacted>:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-03 12:31:16.284  4073  4767 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-03 12:31:16.478     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
+12-03 12:31:16.294  6816  6881 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 112092055
+12-03 12:31:16.994  4073  4252 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-03 12:31:17.000  6816  6881 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 36599202
+12-03 12:31:17.187     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
+12-03 12:31:17.126  7345  8520 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@31cc5dd
+12-03 12:31:18.860  4073  4086 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-03 12:31:19.052     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
+12-03 12:31:18.865  6816  6892 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 5917545
+12-03 12:31:19.173  8175  8296 W libc    : Access denied finding property "ro.hardware.chipname"
+12-03 12:31:19.528  4073  5838 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-03 12:31:19.721     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
+12-03 12:31:19.534  6816  6892 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 142710044
+12-03 12:31:21.886  8160  8383 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+12-03 12:31:23.759   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-03 12:31:23.946     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-03 12:31:23.807  7752  8738 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-03 12:31:24.012  4458  8026 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:24.012  4458  8026 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
+12-03 12:31:24.012  4458  8026 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
+12-03 12:31:24.012  4458  8026 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getDynamicRawDataToIndex(BaseSearchIndexProvider.java:87)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getDynamicSearchIndexableRawData(SettingsSearchIndexablesProvider.java:379)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryDynamicRawData(SettingsSearchIndexablesProvider.java:180)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:133)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-03 12:31:24.013  4458  8026 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-03 12:31:24.014  4458  8026 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:24.023  4458  8026 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-03 12:31:24.042  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:24.042  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
+12-03 12:31:24.042  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
+12-03 12:31:24.042  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-03 12:31:24.043  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-03 12:31:24.047  4458  8026 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-03 12:31:24.052  4458  4494 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:24.052  4458  4494 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:24.052  4458  4494 D FaceSettings: Get non indexable keys. isFaceHardwareDetected: true, size:12
+12-03 12:31:24.074  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-03 12:31:24.104  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-03 12:31:30.741  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:30.741  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
+12-03 12:31:30.741  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
+12-03 12:31:30.741  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getDynamicRawDataToIndex(BaseSearchIndexProvider.java:87)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getDynamicSearchIndexableRawData(SettingsSearchIndexablesProvider.java:379)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryDynamicRawData(SettingsSearchIndexablesProvider.java:180)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:133)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-03 12:31:30.742  4458  4480 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-03 12:31:30.743  4458  4480 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:30.749  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-03 12:31:30.758  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:30.758  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
+12-03 12:31:30.759  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
+12-03 12:31:30.759  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-03 12:31:30.759  4458  4494 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-03 12:31:30.759  4458  4480 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-03 12:31:30.762  4458  4494 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:30.762  4458  4494 D FaceSettings: FaceManager is not null. Hardware detected: true
+12-03 12:31:30.762  4458  4494 D FaceSettings: Get non indexable keys. isFaceHardwareDetected: true, size:12
+12-03 12:31:30.791  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-03 12:31:30.920  4458  4494 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-03 12:31:31.244  4458  7295 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:31.244  4458  7295 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 1
+12-03 12:31:31.259  4458  7295 D SettingsSliceProvider: content://com.android.settings.slices/action/hardware_info_device_model loaded from cache
+12-03 12:31:34.148  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:34.148  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:34.148  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:34.148  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:34.344  7752  9144 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f02d; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:31:34.345  7752  9144 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:31:34.407  7752  9145 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f02d; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:31:34.408  7752  9145 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:31:34.510  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:34.510  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:34.652  7752  9148 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f02d; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:31:34.653  7752  9148 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:31:34.831  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:34.831  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:39.283  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:39.283  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:41.246  4458  7920 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 12:31:43.702  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:43.702  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:48.123  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:48.123  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:50.540  5300  9247 I WebViewFactory: Loading com.google.android.webview version 113.0.5672.136 (code 567263637)
+12-03 12:31:50.549  5300  9247 D nativeloader: Configuring clns-9 for other apk /data/app/~~o7iosbwOazJB2D-rMUHVvw==/com.google.android.trichromelibrary_567263637-_EeWFQI2L6dsbO31EgjOpg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~Pi7uZzsPk9pqqcOBLSf_yg==/com.google.android.webview-emdr81Egx0jvnPQkBT2yeA==/lib/x86_64:/data/app/~~Pi7uZzsPk9pqqcOBLSf_yg==/com.google.android.webview-emdr81Egx0jvnPQkBT2yeA==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~o7iosbwOazJB2D-rMUHVvw==/com.google.android.trichromelibrary_567263637-_EeWFQI2L6dsbO31EgjOpg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-03 12:31:50.551  5300  9247 D nativeloader: Configuring clns-10 for other apk /data/app/~~Pi7uZzsPk9pqqcOBLSf_yg==/com.google.android.webview-emdr81Egx0jvnPQkBT2yeA==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~Pi7uZzsPk9pqqcOBLSf_yg==/com.google.android.webview-emdr81Egx0jvnPQkBT2yeA==/lib/x86_64:/data/app/~~Pi7uZzsPk9pqqcOBLSf_yg==/com.google.android.webview-emdr81Egx0jvnPQkBT2yeA==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~o7iosbwOazJB2D-rMUHVvw==/com.google.android.trichromelibrary_567263637-_EeWFQI2L6dsbO31EgjOpg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-03 12:31:50.617  5300  9252 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed_new"
+12-03 12:31:50.617  5300  9252 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed"
+12-03 12:31:54.317  4020  8064 D <redacted>: threadLoop: entering standby, frames: 418880
+12-03 12:31:55.354  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:55.354  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:31:59.750  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:31:59.750  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:32:10.400  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:32:10.400  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:32:10.979  4073  4260 D CoreBackPreview: Window{8349161 u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6ebace0, mPriority=0, mIsAnimationCallback=false}
+12-03 12:32:12.419  4073  7483 D CoreBackPreview: Window{8349161 u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback null
+12-03 12:32:12.571  4073  4260 W InputManager-JNI: Input channel object '8349161 com.instinct.mushaf/com.instinct.mushaf.MainActivity (client)' was disposed without first being removed with the input manager!
+12-03 12:32:12.612  4073  4594 I ImeTracker: com.instinct.mushaf:d46f37e0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-03 12:32:12.612  4073  4594 I ImeTracker: com.instinct.mushaf:d46f37e0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 12:32:12.620  5091  5091 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
+12-03 12:32:15.536  4020  8064 D <redacted>: threadLoop: entering standby, frames: 637568
+12-03 12:32:15.749  8175  9409 W libc    : Access denied finding property "ro.hardware.chipname"
+12-03 12:32:15.845  4073  6243 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-03 12:32:16.040     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
+12-03 12:32:15.858  6816  6892 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 47129771
+12-03 12:32:16.900  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:32:16.900  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:32:17.136  7752  9462 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@f7af; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(0, 268 - 0, 2114); boundsInWindow: Rect(0, 268 - 0, 2114); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:32:17.136  7752  9462 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2113a; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(44, 342 - 1038, 2040); boundsInWindow: Rect(44, 342 - 1038, 2040); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:32:17.136  7752  9462 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fb70; boundsInParent: Rect(0, 0 - 1080, 1846); boundsInScreen: Rect(1125, 342 - 1080, 2040); boundsInWindow: Rect(1125, 342 - 1080, 2040); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:32:17.136  7752  9462 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@e8ab; boundsInParent: Rect(0, 0 - 1080, 136); boundsInScreen: Rect(0, 0 - 1080, 136); boundsInWindow: Rect(0, 0 - 1080, 136); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: android:id/statusBarBackground; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-03 12:32:17.537  4073  7604 D CoreBackPreview: Window{422e3eb u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@be80792, mPriority=0, mIsAnimationCallback=false}
+12-03 12:32:18.904  4073  4772 D CoreBackPreview: Window{422e3eb u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback null
+12-03 12:32:18.905  4073  4771 W InputManager-JNI: Input channel object '422e3eb com.instinct.mushaf/com.instinct.mushaf.MainActivity (client)' was disposed without first being removed with the input manager!
+12-03 12:32:18.982  4073  4769 I ImeTracker: com.instinct.mushaf:d33cedaa: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-03 12:32:18.986  4073  4769 I ImeTracker: com.instinct.mushaf:d33cedaa: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 12:32:19.006  5091  5091 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
+12-03 12:32:22.005  4020  8064 D <redacted>: threadLoop: entering standby, frames: 856256
+12-03 12:32:23.154  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:32:23.154  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:32:23.771  4073  4516 D CoreBackPreview: Window{54e3695 u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8bfc2e4, mPriority=0, mIsAnimationCallback=false}
+12-03 12:32:24.868  7752  7765 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-03 12:32:24.868  7752  7765 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-03 12:32:26.788  4020  8064 D <redacted>: threadLoop: entering standby, frames: 1005312
+12-03 12:32:32.817  4073  4769 D CoreBackPreview: Window{54e3695 u0 com.instinct.mushaf/com.instinct.mushaf.MainActivity}: Setting back callback null
+12-03 12:32:32.819  4073  4769 W InputManager-JNI: Input channel object '54e3695 com.instinct.mushaf/com.instinct.mushaf.MainActivity (client)' was disposed without first being removed with the input manager!
+12-03 12:32:32.847  4073  4769 I ImeTracker: com.instinct.mushaf:edb23489: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-03 12:32:32.847  4073  4769 I ImeTracker: com.instinct.mushaf:edb23489: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 12:32:32.849  5091  5091 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.instinct.mushaf fieldId=0 fieldName=null extras=null}, false)
