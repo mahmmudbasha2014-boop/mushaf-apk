@@ -1,0 +1,185 @@
+name: apk-render
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to test, e.g. v2.0.8'
+        required: false
+        default: 'v2.0.7'
+  release:
+    types: [published]
+  push:
+    paths: ['.github/workflows/apk-render.yml']
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: ar-a34, api: 34, gpu: swiftshader_indirect }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Fetch release APK
+        run: |
+          TAG="${{ github.event.inputs.tag || github.event.release.tag_name || 'v2.0.7' }}"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          curl -fL --retry 3 -o app.apk "https://github.com/${{ github.repository }}/releases/download/$TAG/mushaf-${TAG#v}.apk"
+          ls -l app.apk
+          sha256sum app.apk | tee apk.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Deps
+        run: |
+          python3 -m pip install pillow uiautomator2 numpy
+          D=$(python3 -c "import uiautomator2,os;print(os.path.dirname(uiautomator2.__file__))")
+          curl -fL -o "$D/assets/u2.apk" https://github.com/openatx/uiautomator2/releases/download/u2-0.5.3/u2.apk
+      - name: Write driver
+        run: |
+          cat > test.py <<'PY'
+          import re, subprocess, time, os
+          from PIL import Image
+          import numpy as np
+          import uiautomator2 as u2
+          PKG = "com.instinct.mushaf"
+          os.makedirs("out", exist_ok=True)
+          def sh(c): return subprocess.run(c, shell=True, capture_output=True, text=True).stdout
+          d = u2.connect()
+          def wait(s): time.sleep(s)
+          def grab(): return d.screenshot().convert("RGB")
+          def stats(im):
+              a = np.asarray(im.convert("L")); h, w = a.shape
+              s = a[int(h*0.1):int(h*0.9)]
+              return "mean %.1f ink(<100) %.4f white(>235) %.3f" % (s.mean(), (s < 100).mean(), (s > 235).mean())
+          def save(name):
+              im = grab(); im.save("out/%s.png" % name); print("SHOT", name, stats(im), flush=True); return im
+          def texts():
+              try: return re.findall(r'text="([^"]+)"', d.dump_hierarchy())[:40]
+              except Exception as e: return [str(e)]
+          def click_text(t):
+              el = d(text=t)
+              if not el.exists(timeout=3): raise Exception("no text " + t)
+              el.click()
+          def ar(n): return str(n).translate(str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩"))
+          def step(name, fn):
+              try:
+                  r = fn(); print("OK", name, r if r is not None else "", flush=True); return r
+              except Exception as e:
+                  print("FAIL", name, repr(e)[:300], flush=True)
+          def goto(num):
+              click_text("الفهرس"); wait(2)
+              el = d(text="صفحة " + ar(num))
+              if not el.exists(timeout=3):
+                  d(scrollable=True).scroll.to(text="صفحة " + ar(num))
+              el = d(text="صفحة " + ar(num))
+              if not el.exists(timeout=3): raise Exception("no page row %s" % num)
+              el.click(); wait(4)
+          print("SDK", sh("adb shell getprop ro.build.version.sdk").strip(), "GPU", sh("adb shell getprop ro.hardware.egl; adb shell getprop ro.kernel.qemu.gltransport").strip(), flush=True)
+          print("WEBVIEW", sh("adb shell dumpsys webviewupdate | head -20"), flush=True)
+          print("LOCALE before", sh("adb shell getprop persist.sys.locale; adb shell getprop ro.product.locale").strip(), flush=True)
+          sh("adb root"); wait(3)
+          sh("adb shell setprop persist.sys.locale ar-EG")
+          sh("adb shell setprop ctl.restart zygote")
+          wait(20)
+          sh("adb wait-for-device")
+          for _ in range(40):
+              if sh("adb shell getprop sys.boot_completed").strip() == "1": break
+              wait(3)
+          wait(10)
+          sh("adb shell cmd locale set-app-locales " + PKG + " --locales ar-EG")
+          print("LOCALE after", sh("adb shell getprop persist.sys.locale").strip(), "cfg", sh("adb shell dumpsys activity | grep -m3 -i 'locales='").strip(), flush=True)
+          d = u2.connect()
+          sh("adb shell pm clear " + PKG)
+          sh("adb logcat -c")
+          sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
+          wait(15)
+          save("00_launch_15s"); wait(10); save("00_launch_25s")
+          print("TEXTS launch", texts(), flush=True)
+          print("HIER", d.dump_hierarchy()[:3000], flush=True)
+          save("00_launch"); print("TEXTS launch", texts(), flush=True)
+          for p in [80, 166, 168, 178, 181, 77]:
+              step("goto%d" % p, lambda: goto(p)); save("page_%03d" % p)
+          def night():
+              click_text("المزيد"); wait(1)
+              el = d(textContains="الوضع الليلي")
+              if not el.exists(timeout=3): raise Exception("no night item")
+              el.click(); wait(4)
+          step("flip", lambda: [ (d.swipe(0.2*d.window_size()[0], 0.45*d.window_size()[1], 0.8*d.window_size()[0], 0.45*d.window_size()[1], 0.15), wait(2)) for _ in range(3)]); save("after_flip")
+          step("night_on", night); save("night_on"); print("TEXTS night", texts(), flush=True)
+          step("night_off", night); save("night_off")
+          # grid view search
+          def menu():
+              click_text("المزيد"); wait(1); save("menu"); print("TEXTS menu", texts(), flush=True)
+          step("menu", menu)
+          for t in ["شبكة", "عرض شبكي", "الشبكة", "الصور المصغرة", "المصغرات", "عرض الصفحات", "Grid"]:
+              el = d(textContains=t)
+              if el.exists(timeout=1):
+                  el.click(); wait(4); save("grid"); print("GRID via", t, texts(), flush=True); break
+          else:
+              print("GRID entry not found", flush=True)
+              d.press("back"); wait(1)
+          sh("adb shell find /sdcard /storage/emulated/0 -name 'mushaf-log*' 2>/dev/null > out/logpaths.txt")
+          for p in open("out/logpaths.txt").read().split():
+              sh("adb pull %s out/mushaf-log.txt" % p)
+          print("LOGFILE", open("out/logpaths.txt").read(), flush=True)
+          sh("adb logcat -d > out/logcat_full.txt")
+          sh("adb logcat -d | grep -iE 'bitmap|BitmapFactory|OpenGLRenderer|hardware|ImageDecoder|skia|chromium|webview|com.instinct.mushaf|FATAL|AndroidRuntime|OutOfMemory|texture' > out/logcat_filtered.txt")
+          sh("adb shell dumpsys gfxinfo %s > out/gfxinfo.txt" % PKG)
+          sh("adb shell dumpsys meminfo %s > out/meminfo.txt" % PKG)
+          print("DONE", flush=True)
+          PY
+      - name: Emulator run
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          profile: pixel_5
+          disable-animations: true
+          disk-size: 4096M
+          ram-size: 3072M
+          emulator-options: -no-window -gpu ${{ matrix.gpu }} -no-snapshot -noaudio -no-boot-anim
+          script: |
+            mkdir -p out
+            adb install -r app.apk
+            cp apk.sha256 out/ || true
+            python3 test.py 2>&1 | tee out/driver.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: render-${{ matrix.name }}
+          path: out
+      - name: Publish results to render-results branch
+        if: always()
+        run: |
+          D="render-${TAG}-${{ matrix.name }}"
+          mkdir -p /tmp/s/$D
+          cp -r out/. /tmp/s/$D/ || true
+          rm -f /tmp/s/$D/logcat_full.txt /tmp/s/$D/logpaths.txt /tmp/s/$D/meminfo.txt
+          for f in /tmp/s/$D/*.txt /tmp/s/$D/*.log /tmp/s/$D/*.sha256; do [ -f "$f" ] && sed -i -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]+/<redacted>/g' "$f"; done
+          git config user.name github-actions
+          git config user.email actions@github.com
+          if git fetch origin render-results; then
+            git checkout -f -B render-results origin/render-results
+          else
+            git checkout --orphan render-results
+            git rm -rf -q . || true
+          fi
+          cp -r /tmp/s/$D .
+          KEEP=$(ls -d render-v*-* 2>/dev/null | sed -E 's/^render-(v[0-9.]+)-.*/\1/' | sort -uV | tail -2)
+          for d in render-v*-*; do v=$(echo "$d" | sed -E 's/^render-(v[0-9.]+)-.*/\1/'); echo "$KEEP" | grep -qx "$v" || git rm -rq "$d"; done
+          git add -f "$D"
+          git commit -m "render $D" || true
+          for i in 1 2 3 4 5 6; do
+            git push origin render-results && break
+            git fetch origin render-results
+            git rebase origin/render-results || git rebase --abort
+            sleep 4
+          done
