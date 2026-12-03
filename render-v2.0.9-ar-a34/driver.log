@@ -21,7 +21,7 @@ LOCALE before en-US
 LOCALE after ar-EG cfg 
 SHOT 00_launch_15s mean 226.6 ink(<100) 0.0357 white(>235) 0.462
 SHOT 00_launch_25s mean 226.6 ink(<100) 0.0357 white(>235) 0.462
-TEXTS launch ['١٢:٣١', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS launch ['١٢:٤٧', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
 HIER <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
 <hierarchy rotation="0">
   <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,136]" drawing-order="0" hint="" display-id="0">
@@ -32,7 +32,7 @@ HIER <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
           <node index="0" text="" resource-id="com.android.systemui:id/status_bar_start_side_container" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[592,6][1008,136]" drawing-order="1" hint="" display-id="0">
             <node index="0" text="" resource-id="com.android.systemui:id/status_bar_start_side_content" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false
 SHOT 00_launch mean 226.6 ink(<100) 0.0357 white(>235) 0.462
-TEXTS launch ['١٢:٣١', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS launch ['١٢:٤٧', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
 SHOT page_001 mean 226.6 ink(<100) 0.0357 white(>235) 0.462
 SHOT page_002 mean 225.8 ink(<100) 0.0389 white(>235) 0.458
 SHOT page_003 mean 229.1 ink(<100) 0.0835 white(>235) 0.789
@@ -40,15 +40,77 @@ SHOT page_004 mean 228.8 ink(<100) 0.0845 white(>235) 0.787
 OK goto77 
 SHOT page_077 mean 225.9 ink(<100) 0.0872 white(>235) 0.730
 SHOT page_078 mean 228.2 ink(<100) 0.0885 white(>235) 0.793
+CUR 316
+CUR 316
+CUR 317
+CUR 317
+CUR 317
+CUR 317
+CUR 318
+CUR 319
+CUR 320
+CUR 321
+CUR 321
+CUR 322
+CUR 323
+CUR 323
+CUR 324
+CUR 324
+CUR 324
+CUR 324
+CUR 325
+CUR 325
+CUR 325
+CUR 326
+CUR 326
+CUR 327
+CUR 328
+CUR 329
+CUR 329
+CUR 330
+CUR 331
+CUR 332
+CUR 332
+CUR 332
+CUR 333
+CUR 334
+CUR 335
+CUR 335
+CUR 335
+CUR 336
+CUR 336
+CUR 337
+CUR 338
+CUR 339
+CUR 340
+CUR 341
+CUR 342
+CUR 342
+CUR 342
+CUR 343
+CUR 344
+CUR 345
+CUR 345
+CUR 346
+CUR 347
+CUR 348
+CUR 349
+CUR 349
+CUR 350
+CUR 350
+CUR 350
+CUR 351
+OK to445 
+SHOT page_445 mean 227.2 ink(<100) 0.0918 white(>235) 0.785
 OK flip [(True, None), (True, None), (True, None)]
-SHOT after_flip mean 229.7 ink(<100) 0.0856 white(>235) 0.808
+SHOT after_flip mean 228.0 ink(<100) 0.0881 white(>235) 0.787
 OK night_on 
-SHOT night_on mean 30.4 ink(<100) 0.9080 white(>235) 0.000
-TEXTS night ['١٢:٣٢', 'سورة النِّسَاءِ', '٨١', 'الجزء الرابع', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
+SHOT night_on mean 31.8 ink(<100) 0.9014 white(>235) 0.000
+TEXTS night ['١٢:٥٧', 'سورة النُّورِ', '٣٥٥', 'الجزء الثامن عشر', 'الفهرس', 'الأجزاء', 'بحث', 'العلامات', 'الصفحات', 'المزيد']
 OK night_off 
-SHOT night_off mean 229.7 ink(<100) 0.0858 white(>235) 0.808
-SHOT menu mean 189.9 ink(<100) 0.0726 white(>235) 0.365
-TEXTS menu ['١٢:٣٢', 'حفظ علامة القراءة هنا', 'الذهاب إلى علامة القراءة', 'الوضع الليلي', 'درجة سطوع الشاشة', 'القارئ', 'حول التطبيق']
+SHOT night_off mean 228.0 ink(<100) 0.0882 white(>235) 0.788
+SHOT menu mean 189.2 ink(<100) 0.0763 white(>235) 0.365
+TEXTS menu ['حفظ علامة القراءة هنا', 'الذهاب إلى علامة القراءة', 'الوضع الليلي', 'درجة سطوع الشاشة', 'القارئ', 'حول التطبيق', '١٢:٥٧']
 OK menu 
 GRID entry not found
 LOGFILE 
