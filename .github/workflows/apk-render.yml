@@ -5,7 +5,7 @@ on:
       tag:
         description: 'Release tag to test, e.g. v2.0.8'
         required: false
-        default: 'v2.0.7'
+        default: 'v2.0.8'
   release:
     types: [published]
   push:
@@ -29,7 +29,7 @@ jobs:
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Fetch release APK
         run: |
-          TAG="${{ github.event.inputs.tag || github.event.release.tag_name || 'v2.0.7' }}"
+          TAG="${{ github.event.inputs.tag || github.event.release.tag_name || 'v2.0.8' }}"
           echo "TAG=$TAG" >> "$GITHUB_ENV"
           curl -fL --retry 3 -o app.apk "https://github.com/${{ github.repository }}/releases/download/$TAG/mushaf-${TAG#v}.apk"
           ls -l app.apk
@@ -104,8 +104,14 @@ jobs:
           print("TEXTS launch", texts(), flush=True)
           print("HIER", d.dump_hierarchy()[:3000], flush=True)
           save("00_launch"); print("TEXTS launch", texts(), flush=True)
-          for p in [80, 166, 168, 178, 181, 77]:
-              step("goto%d" % p, lambda: goto(p)); save("page_%03d" % p)
+          W, H = d.window_size()
+          def nxt():
+              d.swipe(0.2*W, 0.45*H, 0.8*W, 0.45*H, 0.15); wait(3)
+          save("page_001")
+          for n in (2, 3, 4):
+              nxt(); save("page_%03d" % n)
+          step("goto77", lambda: goto(77)); save("page_077")
+          nxt(); save("page_078")
           def night():
               click_text("المزيد"); wait(1)
               el = d(textContains="الوضع الليلي")
