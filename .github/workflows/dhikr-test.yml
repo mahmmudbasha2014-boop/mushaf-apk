@@ -5,13 +5,17 @@ on:
       tag:
         description: 'Release tag to test'
         required: false
-        default: 'v2.4.1'
+        default: 'v2.4.2'
+      wait_fire:
+        description: 'Wait for the real notification (adds about 30 min)'
+        required: false
+        default: 'false'
 permissions:
   contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
       - name: Enable KVM
@@ -20,7 +24,7 @@ jobs:
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Fetch release APK
         run: |
-          TAG="${{ github.event.inputs.tag || 'v2.4.1' }}"
+          TAG="${{ github.event.inputs.tag || 'v2.4.2' }}"
           curl -fL --retry 3 -o app.apk "https://github.com/${{ github.repository }}/releases/download/$TAG/mushaf-${TAG#v}.apk"
           ls -l app.apk
           sha256sum app.apk
@@ -71,6 +75,25 @@ jobs:
                   log("FAIL", name, repr(e)[:300])
 
           log("API", sh("adb shell getprop ro.build.version.sdk").strip())
+          import os
+          WAIT_FIRE = os.environ.get("WAIT_FIRE", "false") == "true"
+          def pages_check():
+              sh("adb shell pm clear " + PKG)
+              sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG); time.sleep(15)
+              log("ROOT", sh("adb root").strip()); time.sleep(4); sh("adb wait-for-device", 60)
+              uid = sh("adb shell stat -c %u /data/data/" + PKG).strip(); log("UID", uid)
+              for page in (100, 552, 30):
+                  sh("adb shell am force-stop " + PKG)
+                  xml = '<?xml version="1.0" encoding="utf-8" standalone="yes" ?><map><int name="lastPage" value="%d" /></map>' % page
+                  sh("adb shell \"mkdir -p /data/data/%s/shared_prefs; echo '%s' > /data/data/%s/shared_prefs/mushaf_prefs.xml; chown %s:%s /data/data/%s/shared_prefs/mushaf_prefs.xml; restorecon -R /data/data/%s/shared_prefs\"" % (PKG, xml, PKG, uid, uid, PKG, PKG))
+                  sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG); time.sleep(10)
+                  dd = u2.connect(); shot(dd, "10_page%d" % page)
+                  w, h = dd.window_size()
+                  dd.double_click(w//2, h//2); time.sleep(2)
+                  shot(dd, "11_page%d_zoomed" % page)
+                  log("PAGE", page, "pkg_focus", sh("adb shell dumpsys window | grep mCurrentFocus").strip())
+              log("VERSION", sh("adb shell dumpsys package %s | grep -E 'versionName|versionCode'" % PKG).strip())
+          step("pages_check", pages_check)
           sh("adb shell pm clear " + PKG)
           sh("adb shell cmd appops set %s SCHEDULE_EXACT_ALARM deny" % PKG)
           sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
@@ -110,6 +133,7 @@ jobs:
           log("EXACT can", sh("adb shell dumpsys alarm | grep -i -E 'exact|%s' | head -8" % PKG))
           shot(d, "05_after_dialogs")
           log("ALARM after save:", has_alarm())
+          log("ALARM_KIND", "inexact" if "window=+" in alarm_line() and "window=0" not in alarm_line() else "exact-or-clock")
           log("ALARM dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:2200])
           t_armed = now_ms(); log("ARMED_AT_EPOCH", t_armed)
           def fire_stats(): return sh("adb shell dumpsys alarm | grep -E 'DHIKR_FIRE|DHIKR_WATCHDOG' | head -12")
@@ -125,7 +149,7 @@ jobs:
           log("SCREEN", sh("adb shell dumpsys power | grep -E 'mWakefulness=|Display Power'").strip())
           log("DOZE enable", sh("adb shell dumpsys deviceidle enable deep").strip(), sh("adb shell dumpsys deviceidle force-idle").strip())
           fired = None
-          for i in range(50):
+          for i in range(50 if WAIT_FIRE else 0):
               time.sleep(30)
               if posted():
                   fired = now_ms(); log("FIRED after", fired - t_armed, "s"); break
@@ -138,7 +162,7 @@ jobs:
           # second fire: keep doze forced, wait for the next interval; detect via changed signature or alarm stats
           n_before = sh("adb shell dumpsys alarm | grep -A12 'Alarm Stats' | head -30")
           fired2 = None; t2 = now_ms()
-          for i in range(40):
+          for i in range(40 if WAIT_FIRE else 0):
               time.sleep(30)
               s2 = notif_sig()
               if s2 != sig1:
@@ -152,14 +176,6 @@ jobs:
           sh("adb shell cmd statusbar expand-notifications"); time.sleep(3)
           d = u2.connect(); shot(d, "06_notification_shade")
           sh("adb shell cmd statusbar collapse")
-          # watchdog: force-stop drops every alarm; the watchdog receiver must bring the reminder back
-          sh("adb shell am force-stop " + PKG); time.sleep(3)
-          log("AFTER force-stop alarm present:", has_alarm())
-          log("ROOT", sh("adb root").strip()); time.sleep(3); sh("adb wait-for-device", 60)
-          out = sh("adb shell am broadcast --include-stopped-packages -a com.instinct.mushaf.DHIKR_WATCHDOG -n com.instinct.mushaf/.DhikrWatchdogReceiver")
-          log("WATCHDOG broadcast:", out.strip()[:300]); time.sleep(4)
-          log("RESULT watchdog_rearmed_cleared_schedule:", has_alarm())
-          log("WATCHDOG dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A5 'DHIKR'")[:1500])
           # reboot re-arm (app not opened after boot)
           log("PRE_REBOOT alarm:", has_alarm())
           sh("adb reboot"); time.sleep(20); sh("adb wait-for-device", 180)
@@ -170,10 +186,21 @@ jobs:
           log("POST_REBOOT boot_completed:", sh("adb shell getprop sys.boot_completed").strip())
           log("RESULT rearmed_after_reboot_without_opening_app:", has_alarm())
           log("POST_REBOOT alarm dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:1500])
+          sh("adb shell input keyevent KEYCODE_WAKEUP"); time.sleep(2)
+          # watchdog: force-stop drops every alarm; the watchdog receiver must bring the reminder back
+          sh("adb shell am force-stop " + PKG); time.sleep(3)
+          log("AFTER force-stop alarm present:", has_alarm())
+          log("ROOT", sh("adb root").strip()); time.sleep(3); sh("adb wait-for-device", 60)
+          out = sh("adb shell am broadcast --include-stopped-packages -a com.instinct.mushaf.DHIKR_WATCHDOG -n com.instinct.mushaf/.DhikrWatchdogReceiver")
+          log("WATCHDOG broadcast:", out.strip()[:300]); time.sleep(4)
+          log("RESULT watchdog_rearmed_cleared_schedule:", has_alarm())
+          log("WATCHDOG dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A5 'DHIKR'")[:1500])
           log("DONE")
           PY
       - name: Emulator dhikr test
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          WAIT_FIRE: ${{ github.event.inputs.wait_fire || 'false' }}
         with:
           api-level: 34
           arch: x86_64
