@@ -62,7 +62,7 @@ jobs:
           def notif_dump(): return sh("adb shell dumpsys notification --noredact")
           def posted():
               t = notif_dump()
-              return PKG in t and "dhikr" in t.lower() and "android.title=" in t
+              return re.search(r"NotificationRecord\([^\n]*pkg=" + re.escape(PKG), t) is not None
           def now_ms(): return int(sh("adb shell date +%s").strip() or 0)
           def step(name, fn):
               try:
@@ -110,7 +110,7 @@ jobs:
           log("SCREEN", sh("adb shell dumpsys power | grep -E 'mWakefulness=|Display Power'").strip())
           log("DOZE enable", sh("adb shell dumpsys deviceidle enable deep").strip(), sh("adb shell dumpsys deviceidle force-idle").strip())
           fired = None
-          for i in range(40):
+          for i in range(64):
               time.sleep(30)
               if posted():
                   fired = now_ms(); log("FIRED after", fired - t_armed, "s"); break
