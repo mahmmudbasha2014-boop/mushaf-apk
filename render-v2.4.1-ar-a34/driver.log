@@ -21,7 +21,7 @@ LOCALE before en-US
 LOCALE after ar-EG cfg 
 SHOT 00_launch_15s mean 213.8 ink(<100) 0.0930 white(>235) 0.404
 SHOT 00_launch_25s mean 213.8 ink(<100) 0.0930 white(>235) 0.404
-TEXTS launch ['٨:٤٠', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS launch ['٧:٤٣', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد']
 HIER <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
 <hierarchy rotation="0">
   <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,136]" drawing-order="0" hint="" display-id="0">
@@ -32,7 +32,7 @@ HIER <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
           <node index="0" text="" resource-id="com.android.systemui:id/status_bar_start_side_container" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[592,6][1008,136]" drawing-order="1" hint="" display-id="0">
             <node index="0" text="" resource-id="com.android.systemui:id/status_bar_start_side_content" class="android.widget.FrameLayout" package="com.android.systemui" content-desc="" checkable="false
 SHOT 00_launch mean 213.8 ink(<100) 0.0930 white(>235) 0.404
-TEXTS launch ['٨:٤٠', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS launch ['٧:٤٣', 'سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد']
 SHOT page_001 mean 213.8 ink(<100) 0.0930 white(>235) 0.404
 SHOT page_002 mean 212.9 ink(<100) 0.0962 white(>235) 0.400
 SHOT page_003 mean 218.0 ink(<100) 0.1403 white(>235) 0.770
@@ -41,10 +41,11 @@ OK goto77
 SHOT page_077 mean 215.1 ink(<100) 0.1445 white(>235) 0.723
 SHOT page_078 mean 217.1 ink(<100) 0.1445 white(>235) 0.770
 CUR 78
-CUR 181
-CUR 271
-CUR 377
-CUR 437
+CUR 164
+CUR 265
+CUR 364
+CUR 426
+CUR 439
 CUR 445
 OK to445 
 SHOT page_445 mean 218.1 ink(<100) 0.1411 white(>235) 0.773
@@ -52,11 +53,11 @@ OK flip [(True, None), (True, None), (True, None)]
 SHOT after_flip mean 216.8 ink(<100) 0.1424 white(>235) 0.751
 OK night_on 
 SHOT night_on mean 31.9 ink(<100) 0.9054 white(>235) 0.001
-TEXTS night ['٨:٥٢', 'سورة الصَّافَّاتِ', '٤٤٨', 'الجزء الثالث والعشرون', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد']
+TEXTS night ['٧:٥٧', 'سورة الصَّافَّاتِ', '٤٤٨', 'الجزء الثالث والعشرون', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد']
 OK night_off 
 SHOT night_off mean 216.8 ink(<100) 0.1424 white(>235) 0.751
-SHOT menu mean 193.1 ink(<100) 0.1156 white(>235) 0.479
-TEXTS menu ['حفظ علامة القراءة هنا', 'الذهاب إلى علامة القراءة', 'متابعة الختمة', 'الوضع الليلي', 'درجة سطوع الشاشة', 'القارئ', 'حول التطبيق', 'إيقاف إبقاء الشاشة مضاءة أثناء القراءة', '٨:٥٣']
+SHOT menu mean 198.2 ink(<100) 0.1132 white(>235) 0.537
+TEXTS menu ['حفظ علامة القراءة هنا', 'الذهاب إلى علامة القراءة', 'متابعة الختمة', 'تذكير بالذكر', 'الوضع الليلي', 'درجة سطوع الشاشة', 'القارئ', 'حول التطبيق', 'إيقاف إبقاء الشاشة مضاءة أثناء القراءة', '٧:٥٧']
 OK menu 
 GRID entry not found
 LOGFILE 
