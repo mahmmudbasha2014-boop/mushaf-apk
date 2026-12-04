@@ -1,0 +1,125 @@
+name: apk-ui
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag'
+        required: false
+        default: 'v2.3.0'
+  push:
+    paths: ['.github/workflows/apk-ui.yml']
+permissions:
+  contents: write
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Fetch release APK
+        run: |
+          TAG="${{ github.event.inputs.tag || 'v2.3.0' }}"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          curl -fL --retry 3 -o app.apk "https://github.com/${{ github.repository }}/releases/download/$TAG/mushaf-${TAG#v}.apk"
+          sha256sum app.apk | tee apk.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Deps
+        run: |
+          python3 -m pip install pillow uiautomator2 numpy
+          D=$(python3 -c "import uiautomator2,os;print(os.path.dirname(uiautomator2.__file__))")
+          curl -fL -o "$D/assets/u2.apk" https://github.com/openatx/uiautomator2/releases/download/u2-0.5.3/u2.apk
+      - name: Write driver
+        run: |
+          cat > ui.py <<'PY'
+          import re, subprocess, time, os
+          import uiautomator2 as u2
+          PKG = "com.instinct.mushaf"
+          os.makedirs("out", exist_ok=True)
+          def sh(c): return subprocess.run(c, shell=True, capture_output=True, text=True).stdout
+          d = u2.connect()
+          def wait(s): time.sleep(s)
+          def save(name):
+              d.screenshot().save("out/%s.png" % name); print("SHOT", name, flush=True)
+          def nodes(tag):
+              try: x = d.dump_hierarchy()
+              except Exception as e: print("DUMPFAIL", e); return
+              items = re.findall(r'<node [^>]*>', x)
+              seen = []
+              for n in items:
+                  t = re.search(r' text="([^"]*)"', n); c = re.search(r'content-desc="([^"]*)"', n)
+                  b = re.search(r'bounds="([^"]*)"', n); k = re.search(r'clickable="(\w+)"', n)
+                  t = t.group(1) if t else ""; c = c.group(1) if c else ""
+                  if t or c: seen.append("[%s] t=%s d=%s clk=%s" % (b.group(1) if b else "", t, c, k.group(1) if k else ""))
+              print("NODES", tag, flush=True)
+              for s in seen[:80]: print("  ", s, flush=True)
+          def step(name, fn):
+              try: r = fn(); print("OK", name, flush=True); return r
+              except Exception as e: print("FAIL", name, repr(e)[:300], flush=True)
+          def tap_any(words):
+              for w in words:
+                  for sel in (d(textContains=w), d(descriptionContains=w)):
+                      if sel.exists(timeout=1):
+                          sel.click(); print("TAPPED", w, flush=True); return w
+              raise Exception("none of %s" % words)
+          sh("adb shell pm clear " + PKG)
+          sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
+          wait(20)
+          W, H = d.window_size()
+          save("01_launch"); nodes("launch")
+          step("tap_center", lambda: d.click(0.5*W, 0.45*H)); wait(2); save("02_tap_center"); nodes("after_tap_center")
+          step("tap_text_line", lambda: d.click(0.55*W, 0.3*H)); wait(2); save("03_tap_line"); nodes("after_tap_line")
+          step("long_press", lambda: d.long_click(0.5*W, 0.4*H, 1.2)); wait(2); save("04_long_press"); nodes("after_long_press")
+          step("tafsir", lambda: tap_any(["تفسير", "التفسير"])); wait(3); save("05_tafsir"); nodes("tafsir")
+          d.press("back"); wait(2); save("06_after_back"); nodes("after_back")
+          def khatma():
+              tap_any(["المزيد"]); wait(2); save("07_more"); nodes("more")
+              tap_any(["متابعة الختمة", "الختمة", "الورد"]); wait(3)
+          step("khatma", khatma); save("08_khatma"); nodes("khatma")
+          sh("adb logcat -d | grep -iE 'FATAL|AndroidRuntime' > out/crash.txt")
+          print("DONE", flush=True)
+          PY
+      - name: Emulator run
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_5
+          disable-animations: true
+          disk-size: 4096M
+          ram-size: 3072M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: |
+            mkdir -p out
+            adb install -r app.apk
+            python3 ui.py 2>&1 | tee out/driver.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ui-shots
+          path: out
+      - name: Publish to render-results
+        if: always()
+        run: |
+          D="render-${TAG}-ui"
+          mkdir -p /tmp/s/$D
+          cp -r out/. /tmp/s/$D/ || true
+          for f in /tmp/s/$D/*.txt /tmp/s/$D/*.log; do [ -f "$f" ] && sed -i -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]+/<redacted>/g' "$f"; done
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git fetch origin render-results
+          git checkout -f -B render-results origin/render-results
+          rm -rf "$D"; cp -r /tmp/s/$D .
+          git add -f "$D"
+          git commit -m "ui $D" || true
+          for i in 1 2 3 4 5 6; do
+            git push origin render-results && break
+            git fetch origin render-results
+            git rebase origin/render-results || git rebase --abort
+            sleep 4
+          done
