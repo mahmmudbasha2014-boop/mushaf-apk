@@ -85,7 +85,10 @@ jobs:
               for page in (100, 552, 30):
                   sh("adb shell am force-stop " + PKG)
                   xml = '<?xml version="1.0" encoding="utf-8" standalone="yes" ?><map><int name="lastPage" value="%d" /></map>' % page
-                  sh("adb shell \"mkdir -p /data/data/%s/shared_prefs; echo '%s' > /data/data/%s/shared_prefs/mushaf_prefs.xml; chown %s:%s /data/data/%s/shared_prefs/mushaf_prefs.xml; restorecon -R /data/data/%s/shared_prefs\"" % (PKG, xml, PKG, uid, uid, PKG, PKG))
+                  open("/tmp/mp.xml","w").write(xml)
+                  sh("adb push /tmp/mp.xml /data/local/tmp/mp.xml")
+                  sh("adb shell \"mkdir -p /data/data/%s/shared_prefs && cp /data/local/tmp/mp.xml /data/data/%s/shared_prefs/mushaf_prefs.xml && chown %s:%s /data/data/%s/shared_prefs/mushaf_prefs.xml && restorecon -R /data/data/%s/shared_prefs\"" % (PKG, PKG, uid, uid, PKG, PKG))
+                  log("PREFS", page, sh("adb shell cat /data/data/%s/shared_prefs/mushaf_prefs.xml" % PKG).strip()[:200])
                   sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG); time.sleep(10)
                   dd = u2.connect(); shot(dd, "10_page%d" % page)
                   w, h = dd.window_size()
