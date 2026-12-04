@@ -5,11 +5,11 @@ on:
       tag:
         description: 'Release tag to test'
         required: false
-        default: 'v2.4.2'
+        default: 'v2.4.3'
       wait_fire:
-        description: 'Wait for the real notification (adds about 30 min)'
+        description: 'Wait for the real notifications (adds about 35 min)'
         required: false
-        default: 'false'
+        default: 'true'
 permissions:
   contents: read
 jobs:
@@ -24,7 +24,7 @@ jobs:
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Fetch release APK
         run: |
-          TAG="${{ github.event.inputs.tag || 'v2.4.2' }}"
+          TAG="${{ github.event.inputs.tag || 'v2.4.3' }}"
           curl -fL --retry 3 -o app.apk "https://github.com/${{ github.repository }}/releases/download/$TAG/mushaf-${TAG#v}.apk"
           ls -l app.apk
           sha256sum app.apk
@@ -76,7 +76,7 @@ jobs:
 
           log("API", sh("adb shell getprop ro.build.version.sdk").strip())
           import os
-          WAIT_FIRE = os.environ.get("WAIT_FIRE", "false") == "true"
+          WAIT_FIRE = os.environ.get("WAIT_FIRE", "true") == "true"
           def pages_check():
               sh("adb shell pm clear " + PKG)
               sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG); time.sleep(15)
@@ -95,7 +95,7 @@ jobs:
               log("VERSION", sh("adb shell dumpsys package %s | grep -E 'versionName|versionCode'" % PKG).strip())
           step("pages_check", pages_check)
           sh("adb shell pm clear " + PKG)
-          sh("adb shell cmd appops set %s SCHEDULE_EXACT_ALARM deny" % PKG)
+          log("EXACT default appops", sh("adb shell cmd appops get %s SCHEDULE_EXACT_ALARM" % PKG).strip(), sh("adb shell cmd appops get %s USE_EXACT_ALARM" % PKG).strip())
           sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
           time.sleep(20)
           d = u2.connect()
@@ -176,6 +176,7 @@ jobs:
           sh("adb shell cmd statusbar expand-notifications"); time.sleep(3)
           d = u2.connect(); shot(d, "06_notification_shade")
           sh("adb shell cmd statusbar collapse")
+          log("LOGCAT MushafDhikr pre-reboot", sh("adb logcat -d -s MushafDhikr:V")[:3000])
           # reboot re-arm (app not opened after boot)
           log("PRE_REBOOT alarm:", has_alarm())
           sh("adb reboot"); time.sleep(20); sh("adb wait-for-device", 180)
@@ -195,12 +196,13 @@ jobs:
           log("WATCHDOG broadcast:", out.strip()[:300]); time.sleep(4)
           log("RESULT watchdog_rearmed_cleared_schedule:", has_alarm())
           log("WATCHDOG dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A5 'DHIKR'")[:1500])
+          log("LOGCAT MushafDhikr", sh("adb logcat -d -s MushafDhikr:V")[:3000])
           log("DONE")
           PY
       - name: Emulator dhikr test
         uses: reactivecircus/android-emulator-runner@v2
         env:
-          WAIT_FIRE: ${{ github.event.inputs.wait_fire || 'false' }}
+          WAIT_FIRE: ${{ github.event.inputs.wait_fire || 'true' }}
         with:
           api-level: 34
           arch: x86_64
