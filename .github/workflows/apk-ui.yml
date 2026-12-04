@@ -66,21 +66,26 @@ jobs:
                       if sel.exists(timeout=1):
                           sel.click(); print("TAPPED", w, flush=True); return w
               raise Exception("none of %s" % words)
+          sh("adb shell settings put global hide_error_dialogs 1")
+          def nodlg():
+              for w in ("Wait", "Close app"):
+                  e = d(text=w)
+                  if e.exists(timeout=1): e.click(); wait(1)
           def launch():
               sh("adb shell am force-stop " + PKG)
               sh("adb shell pm clear " + PKG) if False else None
               sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
-              wait(12)
+              wait(15); nodlg()
           sh("adb shell pm clear " + PKG)
           launch()
           W, H = d.window_size()
           save("01_launch")
-          d.click(0.5*W, 0.45*H); wait(2); save("02_verse_bar"); nodes("verse_bar")
+          nodlg(); d.click(0.5*W, 0.45*H); wait(3); nodlg(); save("02_verse_bar"); nodes("verse_bar")
           step("tafsir", lambda: tap_any(["تفسير"])); wait(4); save("03_tafsir_sheet"); nodes("tafsir_sheet")
           launch()
           for tab in ["المزيد", "الأجزاء", "الصفحات", "العلامات"]:
               launch()
-              step("tab_" + tab, lambda: d(text=tab).click()); wait(3)
+              step("tab_" + tab, lambda: d(text=tab).click()); wait(3); nodlg()
               save("04_tab_" + {"المزيد":"more","الأجزاء":"juz","الصفحات":"pages","العلامات":"marks"}[tab]); nodes("tab_" + tab)
               step("khatma_" + tab, lambda: tap_any(["متابعة الختمة", "الختمة"])); wait(3)
               save("05_khatma_from_" + {"المزيد":"more","الأجزاء":"juz","الصفحات":"pages","العلامات":"marks"}[tab]); nodes("khatma_from_" + tab)
