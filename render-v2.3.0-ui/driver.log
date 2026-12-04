@@ -1,11 +1,6 @@
 SHOT 01_launch
 SHOT 02_verse_bar
 NODES verse_bar
-   [[158,6][249,136]] t=8:53  d=8:53 AM clk=false
-   [[249,6][310,136]] t= d=Android System notification:  clk=false
-   [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone signal full. clk=false
-   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
    [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
    [[428,174][654,230]] t=١ d= clk=false
    [[50,175][428,228]] t=الجزء الأول d= clk=false
@@ -27,11 +22,16 @@ NODES verse_bar
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
+   [[158,6][249,136]] t=6:36  d=6:36 PM clk=false
+   [[249,6][310,136]] t= d=Android System notification:  clk=false
+   [[883,50][924,91]] t= d=Wifi signal full. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
 TAPPED تفسير
 OK tafsir
 SHOT 03_tafsir_sheet
 NODES tafsir_sheet
-   [[158,6][249,136]] t=8:53  d=8:53 AM clk=false
+   [[158,6][249,136]] t=6:36  d=6:36 PM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -55,10 +55,10 @@ NODES tab_المزيد
    [[93,1337][987,1469]] t=القارئ d= clk=true
    [[93,1469][987,1601]] t=حول التطبيق d= clk=true
    [[93,1601][987,1733]] t=إيقاف إبقاء الشاشة مضاءة أثناء القراءة d= clk=true
-   [[158,6][249,136]] t=8:54  d=8:54 AM clk=false
+   [[158,6][249,136]] t=6:37  d=6:37 PM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[924,40][965,101]] t= d=Phone three bars. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
 TAPPED متابعة الختمة
 OK khatma_المزيد
@@ -91,7 +91,7 @@ NODES khatma_from_المزيد
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:54  d=8:54 AM clk=false
+   [[158,6][249,136]] t=6:37  d=6:37 PM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -99,11 +99,6 @@ NODES khatma_from_المزيد
 OK tab_الأجزاء
 SHOT 04_tab_juz
 NODES tab_الأجزاء
-   [[158,6][249,136]] t=8:54  d=8:54 AM clk=false
-   [[249,6][310,136]] t= d=Android System notification:  clk=false
-   [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone signal full. clk=false
-   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
    [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
    [[428,174][654,230]] t=١ d= clk=false
    [[50,175][428,228]] t=الجزء الأول d= clk=false
@@ -149,14 +144,14 @@ NODES tab_الأجزاء
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
+   [[158,6][249,136]] t=6:37  d=6:37 PM clk=false
+   [[249,6][310,136]] t= d=Android System notification:  clk=false
+   [[883,50][924,91]] t= d=Wifi signal full. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
 FAIL khatma_الأجزاء Exception("none of ['متابعة الختمة', 'الختمة']")
 SHOT 05_khatma_from_juz
 NODES khatma_from_الأجزاء
-   [[158,6][249,136]] t=8:54  d=8:54 AM clk=false
-   [[249,6][310,136]] t= d=Android System notification:  clk=false
-   [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone signal full. clk=false
-   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
    [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
    [[428,174][654,230]] t=١ d= clk=false
    [[50,175][428,228]] t=الجزء الأول d= clk=false
@@ -202,10 +197,15 @@ NODES khatma_from_الأجزاء
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
+   [[158,6][249,136]] t=6:37  d=6:37 PM clk=false
+   [[249,6][310,136]] t= d=Android System notification:  clk=false
+   [[883,50][924,91]] t= d=Wifi signal full. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
 OK tab_الصفحات
 SHOT 04_tab_pages
 NODES tab_الصفحات
-   [[158,6][249,136]] t=8:55  d=8:55 AM clk=false
+   [[158,6][249,136]] t=6:37  d=6:37 PM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -255,7 +255,7 @@ NODES tab_الصفحات
 FAIL khatma_الصفحات Exception("none of ['متابعة الختمة', 'الختمة']")
 SHOT 05_khatma_from_pages
 NODES khatma_from_الصفحات
-   [[158,6][249,136]] t=8:55  d=8:55 AM clk=false
+   [[158,6][249,136]] t=6:38  d=6:38 PM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -305,10 +305,10 @@ NODES khatma_from_الصفحات
 OK tab_العلامات
 SHOT 04_tab_marks
 NODES tab_العلامات
-   [[158,6][249,136]] t=8:55  d=8:55 AM clk=false
+   [[158,6][249,136]] t=6:38  d=6:38 PM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone three bars. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
    [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
    [[428,174][654,230]] t=١ d= clk=false
@@ -328,10 +328,10 @@ NODES tab_العلامات
 FAIL khatma_العلامات Exception("none of ['متابعة الختمة', 'الختمة']")
 SHOT 05_khatma_from_marks
 NODES khatma_from_العلامات
-   [[158,6][249,136]] t=8:55  d=8:55 AM clk=false
+   [[158,6][249,136]] t=6:38  d=6:38 PM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone three bars. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
    [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
    [[428,174][654,230]] t=١ d= clk=false
