@@ -1,0 +1,64 @@
+SDK 34 GPU emulation
+WEBVIEW Current WebView Update Service state
+  Multiprocess enabled: true
+  Current WebView package (name, version): (com.google.android.webview, 113.0.5672.136)
+  Minimum targetSdkVersion: 33
+  Minimum WebView version code: 567263637
+  Number of relros started: 1
+  Number of relros finished: 1
+  WebView package dirty: false
+  Any WebView package installed: true
+  Preferred WebView package (name, version): (com.google.android.webview, 113.0.5672.136)
+  WebView packages:
+    Valid package com.google.android.webview (versionName: 113.0.5672.136, versionCode: 567263637, targetSdkVersion: 34) is  installed/enabled for all users
+    com.google.android.webview.beta is NOT installed.
+    com.google.android.webview.dev is NOT installed.
+    com.google.android.webview.canary is NOT installed.
+    com.google.android.webview.debug is NOT installed.
+    com.android.webview is NOT installed.
+
+LOCALE before en-US
+LOCALE after ar-EG cfg 
+SHOT 00_launch_15s mean 213.8 ink(<100) 0.0930 white(>235) 0.404
+SHOT 00_launch_25s mean 213.8 ink(<100) 0.0930 white(>235) 0.404
+TEXTS launch ['سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد', '٨:٠٧']
+HIER <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2340]" drawing-order="0" hint="" display-id="0">
+    <node index="0" text="" resource-id="" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,0][1080,2274]" drawing-order="1" hint="" display-id="0">
+      <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="2" hint="" display-id="0">
+        <node index="0" text="" resource-id="com.instinct.mushaf:id/action_bar_root" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="1" hint="" display-id="0">
+          <node index="0" text="" resource-id="android:id/content" class="android.widget.FrameLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="2" hint="" display-id="0">
+            <node index="0" text="" resource-id="com.instinct.mushaf:id/root" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" selected="false" visible-to-user="true" bounds="[0,136][1080,2274]" drawing-order="1" hint="" display-id="0">
+              <node index="0" text="" resource-id="com.instinct.mushaf:id/topBar" class="android.widget.LinearLayout" package="com.instinct.mushaf" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" editable="false" sel
+SHOT 00_launch mean 213.8 ink(<100) 0.0930 white(>235) 0.404
+TEXTS launch ['سورة ٱلْفَاتِحَةِ', '١', 'الجزء الأول', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد', '٨:٠٧']
+SHOT page_001 mean 213.8 ink(<100) 0.0930 white(>235) 0.404
+SHOT page_002 mean 212.9 ink(<100) 0.0962 white(>235) 0.400
+SHOT page_003 mean 218.0 ink(<100) 0.1403 white(>235) 0.770
+SHOT page_004 mean 217.9 ink(<100) 0.1410 white(>235) 0.773
+OK goto77 
+SHOT page_077 mean 215.1 ink(<100) 0.1445 white(>235) 0.723
+SHOT page_078 mean 217.1 ink(<100) 0.1445 white(>235) 0.770
+CUR 78
+CUR 181
+CUR 284
+CUR 391
+CUR 439
+CUR 444
+CUR 445
+OK to445 
+SHOT page_445 mean 218.1 ink(<100) 0.1411 white(>235) 0.773
+OK flip [(True, None), (True, None), (True, None)]
+SHOT after_flip mean 216.8 ink(<100) 0.1424 white(>235) 0.751
+OK night_on 
+SHOT night_on mean 31.9 ink(<100) 0.9054 white(>235) 0.001
+TEXTS night ['سورة الصَّافَّاتِ', '٤٤٨', 'الجزء الثالث والعشرون', 'مشاري راشد العفاسي  ▾', '▶', '⬇', 'الفهرس', 'الأجزاء', 'بحث', '☆ علّم', 'للعلامة', 'العلامات', 'الصفحات', 'المزيد', '٨:١٩']
+OK night_off 
+SHOT night_off mean 216.8 ink(<100) 0.1424 white(>235) 0.751
+SHOT menu mean 187.2 ink(<100) 0.1241 white(>235) 0.421
+TEXTS menu ['حفظ علامة القراءة هنا', 'الذهاب إلى علامة القراءة', 'الوضع الليلي', 'درجة سطوع الشاشة', 'القارئ', 'حول التطبيق', 'إيقاف إبقاء الشاشة مضاءة أثناء القراءة', '٨:١٩']
+OK menu 
+GRID entry not found
+LOGFILE 
+DONE
