@@ -1,158 +1,111 @@
 SHOT 01_launch
-NODES launch
-   [[158,6][249,136]] t=8:41  d=8:41 AM clk=false
+SHOT 02_verse_bar
+NODES verse_bar
+   [[158,6][249,136]] t=8:45  d=8:45 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
-   [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
-   [[428,174][654,230]] t=١ d= clk=false
-   [[50,175][428,228]] t=الجزء الأول d= clk=false
-   [[308,268][1080,378]] t=مشاري راشد العفاسي  ▾ d= clk=true
-   [[154,268][308,378]] t=▶ d= clk=true
-   [[0,268][154,378]] t=⬇ d= clk=true
-   [[945,2114][1080,2274]] t=الفهرس d= clk=true
-   [[810,2114][945,2274]] t=الأجزاء d= clk=true
-   [[675,2114][810,2274]] t=بحث d= clk=true
-   [[540,2114][675,2274]] t=☆ علّم d= clk=true
-   [[405,2114][540,2274]] t=للعلامة d= clk=true
-   [[270,2114][405,2274]] t=العلامات d= clk=true
-   [[135,2114][270,2274]] t=الصفحات d= clk=true
-   [[0,2114][135,2274]] t=المزيد d= clk=true
-OK tap_center
-SHOT 02_tap_center
-NODES after_tap_center
-   [[158,6][249,136]] t=8:41  d=8:41 AM clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL tafsir Exception("none of ['تفسير']")
+SHOT 03_tafsir_sheet
+NODES tafsir_sheet
+   [[158,6][249,136]] t=8:45  d=8:45 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
-   [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
-   [[428,174][654,230]] t=١ d= clk=false
-   [[50,175][428,228]] t=الجزء الأول d= clk=false
-   [[308,268][1080,378]] t=مشاري راشد العفاسي  ▾ d= clk=true
-   [[154,268][308,378]] t=▶ d= clk=true
-   [[0,268][154,378]] t=⬇ d= clk=true
-   [[66,1854][1014,1927]] t=سورة ٱلْفَاتِحَةِ - الآية ٢ d= clk=false
-   [[856,1927][1014,2048]] t=تفسير d= clk=true
-   [[698,1927][856,2048]] t=تشغيل d= clk=true
-   [[540,1927][698,2048]] t=علامة d= clk=true
-   [[382,1927][540,2048]] t=نسخ d= clk=true
-   [[224,1927][382,2048]] t=مشاركة d= clk=true
-   [[66,1927][224,2048]] t=إغلاق d= clk=true
-   [[945,2114][1080,2274]] t=الفهرس d= clk=true
-   [[810,2114][945,2274]] t=الأجزاء d= clk=true
-   [[675,2114][810,2274]] t=بحث d= clk=true
-   [[540,2114][675,2274]] t=☆ علّم d= clk=true
-   [[405,2114][540,2274]] t=للعلامة d= clk=true
-   [[270,2114][405,2274]] t=العلامات d= clk=true
-   [[135,2114][270,2274]] t=الصفحات d= clk=true
-   [[0,2114][135,2274]] t=المزيد d= clk=true
-OK tap_text_line
-SHOT 03_tap_line
-NODES after_tap_line
-   [[158,6][249,136]] t=8:41  d=8:41 AM clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL tab_المزيد UiObjectNotFoundError({'code': -32002, 'data': "Selector [text='المزيد']", 'method': 'wait'})
+SHOT 04_tab_more
+NODES tab_المزيد
+   [[158,6][249,136]] t=8:46  d=8:46 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
-   [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
-   [[428,174][654,230]] t=١ d= clk=false
-   [[50,175][428,228]] t=الجزء الأول d= clk=false
-   [[308,268][1080,378]] t=مشاري راشد العفاسي  ▾ d= clk=true
-   [[154,268][308,378]] t=▶ d= clk=true
-   [[0,268][154,378]] t=⬇ d= clk=true
-   [[945,2114][1080,2274]] t=الفهرس d= clk=true
-   [[810,2114][945,2274]] t=الأجزاء d= clk=true
-   [[675,2114][810,2274]] t=بحث d= clk=true
-   [[540,2114][675,2274]] t=☆ علّم d= clk=true
-   [[405,2114][540,2274]] t=للعلامة d= clk=true
-   [[270,2114][405,2274]] t=العلامات d= clk=true
-   [[135,2114][270,2274]] t=الصفحات d= clk=true
-   [[0,2114][135,2274]] t=المزيد d= clk=true
-OK long_press
-SHOT 04_long_press
-NODES after_long_press
-   [[158,6][249,136]] t=8:41  d=8:41 AM clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL khatma_المزيد Exception("none of ['متابعة الختمة', 'الختمة']")
+SHOT 05_khatma_from_more
+NODES khatma_from_المزيد
+   [[158,6][249,136]] t=8:46  d=8:46 AM clk=false
+   [[249,6][310,136]] t= d=Android System notification:  clk=false
+   [[883,50][924,91]] t= d=Wifi signal full. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL tab_الأجزاء UiObjectNotFoundError({'code': -32002, 'data': "Selector [text='الأجزاء']", 'method': 'wait'})
+SHOT 04_tab_juz
+NODES tab_الأجزاء
+   [[158,6][249,136]] t=8:46  d=8:46 AM clk=false
+   [[249,6][310,136]] t= d=Android System notification:  clk=false
+   [[883,50][924,91]] t= d=Wifi signal full. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL khatma_الأجزاء Exception("none of ['متابعة الختمة', 'الختمة']")
+SHOT 05_khatma_from_juz
+NODES khatma_from_الأجزاء
+   [[158,6][249,136]] t=8:47  d=8:47 AM clk=false
+   [[249,6][310,136]] t= d=Android System notification:  clk=false
+   [[883,50][924,91]] t= d=Wifi signal full. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL tab_الصفحات UiObjectNotFoundError({'code': -32002, 'data': "Selector [text='الصفحات']", 'method': 'wait'})
+SHOT 04_tab_pages
+NODES tab_الصفحات
+   [[158,6][249,136]] t=8:47  d=8:47 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone three bars. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
-   [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
-   [[428,174][654,230]] t=١ d= clk=false
-   [[50,175][428,228]] t=الجزء الأول d= clk=false
-   [[308,268][1080,378]] t=مشاري راشد العفاسي  ▾ d= clk=true
-   [[154,268][308,378]] t=▶ d= clk=true
-   [[0,268][154,378]] t=⬇ d= clk=true
-   [[945,2114][1080,2274]] t=الفهرس d= clk=true
-   [[810,2114][945,2274]] t=الأجزاء d= clk=true
-   [[675,2114][810,2274]] t=بحث d= clk=true
-   [[540,2114][675,2274]] t=☆ علّم d= clk=true
-   [[405,2114][540,2274]] t=للعلامة d= clk=true
-   [[270,2114][405,2274]] t=العلامات d= clk=true
-   [[135,2114][270,2274]] t=الصفحات d= clk=true
-   [[0,2114][135,2274]] t=المزيد d= clk=true
-FAIL tafsir Exception("none of ['تفسير', 'التفسير']")
-SHOT 05_tafsir
-NODES tafsir
-   [[158,6][249,136]] t=8:41  d=8:41 AM clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL khatma_الصفحات Exception("none of ['متابعة الختمة', 'الختمة']")
+SHOT 05_khatma_from_pages
+NODES khatma_from_الصفحات
+   [[158,6][249,136]] t=8:47  d=8:47 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone three bars. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
-   [[654,172][1030,232]] t=سورة ٱلْفَاتِحَةِ d= clk=false
-   [[428,174][654,230]] t=١ d= clk=false
-   [[50,175][428,228]] t=الجزء الأول d= clk=false
-   [[308,268][1080,378]] t=مشاري راشد العفاسي  ▾ d= clk=true
-   [[154,268][308,378]] t=▶ d= clk=true
-   [[0,268][154,378]] t=⬇ d= clk=true
-   [[945,2114][1080,2274]] t=الفهرس d= clk=true
-   [[810,2114][945,2274]] t=الأجزاء d= clk=true
-   [[675,2114][810,2274]] t=بحث d= clk=true
-   [[540,2114][675,2274]] t=☆ علّم d= clk=true
-   [[405,2114][540,2274]] t=للعلامة d= clk=true
-   [[270,2114][405,2274]] t=العلامات d= clk=true
-   [[135,2114][270,2274]] t=الصفحات d= clk=true
-   [[0,2114][135,2274]] t=المزيد d= clk=true
-SHOT 06_after_back
-NODES after_back
-   [[158,6][249,136]] t=8:41  d=8:41 AM clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL tab_العلامات UiObjectNotFoundError({'code': -32002, 'data': "Selector [text='العلامات']", 'method': 'wait'})
+SHOT 04_tab_marks
+NODES tab_العلامات
+   [[158,6][249,136]] t=8:48  d=8:48 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone three bars. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
-   [[103,226][1021,287]] t=Fri, Dec 4 d=Fri, Dec 4 clk=true
-   [[310,1413][519,1685]] t=Gmail d=Gmail clk=true
-   [[561,1413][770,1685]] t=Photos d=Photos clk=true
-   [[812,1413][1021,1685]] t=YouTube d=YouTube clk=true
-   [[0,136][1080,2274]] t= d=Home clk=false
-   [[73,1788][255,1993]] t=Phone d=Phone clk=true
-   [[324,1788][506,1993]] t=Messages d=Messages clk=true
-   [[575,1788][757,1993]] t=Chrome d=Chrome clk=true
-   [[826,1788][1007,1993]] t=مصحفي d=Predicted app: مصحفي clk=true
-   [[72,2052][1007,2225]] t= d=Search clk=true
-   [[83,2072][215,2204]] t= d=Google app clk=true
-   [[732,2052][864,2225]] t= d=Voice search clk=true
-   [[864,2052][996,2225]] t= d=Google Lens clk=true
-FAIL khatma Exception("none of ['المزيد']")
-SHOT 08_khatma
-NODES khatma
-   [[158,6][249,136]] t=8:41  d=8:41 AM clk=false
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
+FAIL khatma_العلامات Exception("none of ['متابعة الختمة', 'الختمة']")
+SHOT 05_khatma_from_marks
+NODES khatma_from_العلامات
+   [[158,6][249,136]] t=8:48  d=8:48 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone three bars. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
    [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
-   [[103,226][1021,287]] t=Fri, Dec 4 d=Fri, Dec 4 clk=true
-   [[310,1413][519,1685]] t=Gmail d=Gmail clk=true
-   [[561,1413][770,1685]] t=Photos d=Photos clk=true
-   [[812,1413][1021,1685]] t=YouTube d=YouTube clk=true
-   [[0,136][1080,2274]] t= d=Home clk=false
-   [[73,1788][255,1993]] t=Phone d=Phone clk=true
-   [[324,1788][506,1993]] t=Messages d=Messages clk=true
-   [[575,1788][757,1993]] t=Chrome d=Chrome clk=true
-   [[826,1788][1007,1993]] t=مصحفي d=Predicted app: مصحفي clk=true
-   [[72,2052][1007,2225]] t= d=Search clk=true
-   [[83,2072][215,2204]] t= d=Google app clk=true
-   [[732,2052][864,2225]] t= d=Voice search clk=true
-   [[864,2052][996,2225]] t= d=Google Lens clk=true
+   [[137,1033][943,1100]] t=Pixel Launcher isn't responding d= clk=false
+   [[71,1141][1009,1273]] t=Close app d= clk=true
+   [[71,1273][1009,1405]] t=Wait d= clk=true
 DONE
