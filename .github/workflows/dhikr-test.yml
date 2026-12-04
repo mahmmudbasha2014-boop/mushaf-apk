@@ -1,0 +1,146 @@
+name: dhikr-test
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to test'
+        required: false
+        default: 'v2.4.0'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Fetch release APK
+        run: |
+          TAG="${{ github.event.inputs.tag || 'v2.4.0' }}"
+          curl -fL --retry 3 -o app.apk "https://github.com/${{ github.repository }}/releases/download/$TAG/mushaf-${TAG#v}.apk"
+          ls -l app.apk
+          sha256sum app.apk
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Deps
+        run: |
+          python3 -m pip install pillow uiautomator2
+          D=$(python3 -c "import uiautomator2,os;print(os.path.dirname(uiautomator2.__file__))")
+          curl -fL -o "$D/assets/u2.apk" https://github.com/openatx/uiautomator2/releases/download/u2-0.5.3/u2.apk
+      - name: Write driver
+        run: |
+          cat > test.py <<'PY'
+          import re, subprocess, time, os, base64, io, sys
+          from PIL import Image
+          import uiautomator2 as u2
+          PKG = "com.instinct.mushaf"
+          def sh(c, t=120):
+              try: return subprocess.run(c, shell=True, capture_output=True, text=True, timeout=t).stdout
+              except Exception as e: return "ERR %r" % e
+          def log(*a): print(*a, flush=True)
+          def shot(d, name):
+              try:
+                  im = d.screenshot().convert("RGB"); w, h = im.size
+                  im = im.resize((300, int(300*h/w))); b = io.BytesIO(); im.save(b, "JPEG", quality=55)
+                  log("SHOT_BEGIN", name); log(base64.b64encode(b.getvalue()).decode()); log("SHOT_END")
+              except Exception as e: log("SHOTFAIL", name, repr(e))
+          def alarm_line():
+              t = sh("adb shell dumpsys alarm")
+              blocks = re.findall(r"(?:RTC_WAKEUP|RTC)[^\n]*\n(?:[^\n]*\n){0,6}", t)
+              out = [b for b in blocks if PKG in b and "DHIKR" in b.upper()]
+              return out[0] if out else ""
+          def alarm_when():
+              t = sh("adb shell dumpsys alarm")
+              m = re.search(PKG + r"[^\n]*\n(?:[^\n]*\n){0,8}?[^\n]*DHIKR", t)
+              ms = re.findall(r"origWhen=(\d+)|whenElapsed=(\d+)|when=(\d+)", alarm_line())
+              return ms
+          def has_alarm(): return "DHIKR" in sh("adb shell dumpsys alarm | grep -i -A3 " + PKG).upper()
+          def notif_dump(): return sh("adb shell dumpsys notification --noredact")
+          def posted():
+              t = notif_dump()
+              return PKG in t and "dhikr" in t.lower() and "android.title=" in t
+          def now_ms(): return int(sh("adb shell date +%s").strip() or 0)
+          def step(name, fn):
+              try:
+                  r = fn(); log("OK", name, r if r is not None else ""); return r
+              except Exception as e:
+                  log("FAIL", name, repr(e)[:300])
+
+          log("API", sh("adb shell getprop ro.build.version.sdk").strip())
+          sh("adb shell pm clear " + PKG)
+          sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
+          time.sleep(20)
+          d = u2.connect()
+          shot(d, "01_launch")
+          def open_dialog():
+              d(text="المزيد").click(); time.sleep(2)
+              d(text="تذكير بالذكر").click(); time.sleep(2)
+              shot(d, "02_dhikr_dialog")
+          step("open_dhikr_dialog", open_dialog)
+          log("TEXTS dialog", re.findall(r'text="([^"]+)"', d.dump_hierarchy())[:30])
+          def pick15():
+              d(text="كل ١٥ دقيقة").click(); time.sleep(1)
+              d(text="حفظ").click(); time.sleep(3)
+          step("pick_15_and_save", pick15)
+          shot(d, "03_after_save")
+          # notification permission prompt (API 33+)
+          def allow():
+              for rid in ("com.android.permissioncontroller:id/permission_allow_button", "com.android.packageinstaller:id/permission_allow_button"):
+                  el = d(resourceId=rid)
+                  if el.exists(timeout=4):
+                      shot(d, "04_permission_prompt"); el.click(); time.sleep(2); return "allowed via " + rid
+              for t in ("Allow", "السماح", "ALLOW"):
+                  if d(text=t).exists(timeout=2): shot(d, "04_permission_prompt"); d(text=t).click(); return "allowed " + t
+              return "NO PROMPT FOUND"
+          step("notification_permission_prompt", allow)
+          log("PERM", sh("adb shell dumpsys package %s | grep -i POST_NOTIFICATIONS" % PKG).strip())
+          shot(d, "05_after_permission")
+          # the dialog may have been saved before the permission answer; re-save so schedule is armed after grant
+          log("ALARM after save:", has_alarm())
+          log("ALARM dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:1500])
+          t_armed = now_ms(); log("ARMED_AT_EPOCH", t_armed)
+          # screen off + force doze
+          sh("adb shell input keyevent KEYCODE_HOME")
+          sh("adb shell dumpsys battery unplug")
+          sh("adb shell input keyevent KEYCODE_SLEEP"); time.sleep(3)
+          log("SCREEN", sh("adb shell dumpsys power | grep -E 'mWakefulness=|Display Power'").strip())
+          log("DOZE enable", sh("adb shell dumpsys deviceidle enable deep").strip(), sh("adb shell dumpsys deviceidle force-idle").strip())
+          fired = None
+          for i in range(40):
+              time.sleep(30)
+              if posted():
+                  fired = now_ms(); log("FIRED after", fired - t_armed, "s"); break
+              if i % 4 == 0: log("waiting", (i+1)*30, "s; idle:", sh("adb shell dumpsys deviceidle get deep").strip())
+          log("RESULT fired_screen_off_doze:", fired is not None, "elapsed_s:", (fired - t_armed) if fired else None)
+          log("NOTIF dump:", "\n".join([l for l in notif_dump().splitlines() if PKG in l or "android.title" in l or "android.text" in l][:12]))
+          log("REARMED after fire:", has_alarm())
+          sh("adb shell dumpsys deviceidle unforce"); sh("adb shell dumpsys battery reset")
+          sh("adb shell input keyevent KEYCODE_WAKEUP"); sh("adb shell wm dismiss-keyguard"); time.sleep(3)
+          sh("adb shell cmd statusbar expand-notifications"); time.sleep(3)
+          d = u2.connect(); shot(d, "06_notification_shade")
+          sh("adb shell cmd statusbar collapse")
+          # reboot re-arm (app not opened after boot)
+          log("PRE_REBOOT alarm:", has_alarm())
+          sh("adb reboot"); time.sleep(20); sh("adb wait-for-device", 180)
+          for _ in range(60):
+              if sh("adb shell getprop sys.boot_completed").strip() == "1": break
+              time.sleep(4)
+          time.sleep(45)
+          log("POST_REBOOT boot_completed:", sh("adb shell getprop sys.boot_completed").strip())
+          log("RESULT rearmed_after_reboot_without_opening_app:", has_alarm())
+          log("POST_REBOOT alarm dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:1200])
+          log("DONE")
+          PY
+      - name: Emulator dhikr test
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          ram-size: 3072M
+          script: adb install -r app.apk && python3 test.py
