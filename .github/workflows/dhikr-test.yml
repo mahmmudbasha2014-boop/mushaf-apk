@@ -5,13 +5,13 @@ on:
       tag:
         description: 'Release tag to test'
         required: false
-        default: 'v2.4.0'
+        default: 'v2.4.1'
 permissions:
   contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - name: Enable KVM
@@ -20,7 +20,7 @@ jobs:
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Fetch release APK
         run: |
-          TAG="${{ github.event.inputs.tag || 'v2.4.0' }}"
+          TAG="${{ github.event.inputs.tag || 'v2.4.1' }}"
           curl -fL --retry 3 -o app.apk "https://github.com/${{ github.repository }}/releases/download/$TAG/mushaf-${TAG#v}.apk"
           ls -l app.apk
           sha256sum app.apk
@@ -72,6 +72,7 @@ jobs:
 
           log("API", sh("adb shell getprop ro.build.version.sdk").strip())
           sh("adb shell pm clear " + PKG)
+          sh("adb shell cmd appops set %s SCHEDULE_EXACT_ALARM deny" % PKG)
           sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
           time.sleep(20)
           d = u2.connect()
@@ -87,42 +88,78 @@ jobs:
               d(text="حفظ").click(); time.sleep(3)
           step("pick_15_and_save", pick15)
           shot(d, "03_after_save")
-          # notification permission prompt (API 33+)
-          def allow():
-              for rid in ("com.android.permissioncontroller:id/permission_allow_button", "com.android.packageinstaller:id/permission_allow_button"):
-                  el = d(resourceId=rid)
-                  if el.exists(timeout=4):
-                      shot(d, "04_permission_prompt"); el.click(); time.sleep(2); return "allowed via " + rid
-              for t in ("Allow", "السماح", "ALLOW"):
-                  if d(text=t).exists(timeout=2): shot(d, "04_permission_prompt"); d(text=t).click(); return "allowed " + t
-              return "NO PROMPT FOUND"
-          step("notification_permission_prompt", allow)
+          def handle_dialogs():
+              seen = []
+              for _ in range(6):
+                  time.sleep(2)
+                  hit = False
+                  for rid in ("com.android.permissioncontroller:id/permission_allow_button", "com.android.packageinstaller:id/permission_allow_button"):
+                      el = d(resourceId=rid)
+                      if el.exists(timeout=1):
+                          shot(d, "04_permission_prompt"); el.click(); seen.append("perm_allowed"); hit = True; break
+                  if hit: continue
+                  if d(text="ضبط دقة التذكير").exists(timeout=1):
+                      log("TEXTS precision dialog", re.findall(r'text="([^"]+)"', d.dump_hierarchy())[:20])
+                      shot(d, "04b_precision_dialog")
+                      if d(text="لاحقًا").exists(timeout=1): d(text="لاحقًا").click(); seen.append("precision_later"); hit = True
+                  if not hit: break
+              return seen
+          step("dialogs_after_save", handle_dialogs)
           log("PERM", sh("adb shell dumpsys package %s | grep -i POST_NOTIFICATIONS" % PKG).strip())
-          shot(d, "05_after_permission")
-          # the dialog may have been saved before the permission answer; re-save so schedule is armed after grant
+          log("EXACT appops", sh("adb shell cmd appops get %s SCHEDULE_EXACT_ALARM" % PKG).strip())
+          log("EXACT can", sh("adb shell dumpsys alarm | grep -i -E 'exact|%s' | head -8" % PKG))
+          shot(d, "05_after_dialogs")
           log("ALARM after save:", has_alarm())
-          log("ALARM dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:1500])
+          log("ALARM dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:2200])
           t_armed = now_ms(); log("ARMED_AT_EPOCH", t_armed)
-          # screen off + force doze
+          def fire_stats(): return sh("adb shell dumpsys alarm | grep -E 'DHIKR_FIRE|DHIKR_WATCHDOG' | head -12")
+          def notif_ids():
+              t = notif_dump()
+              return re.findall(r"NotificationRecord\([^\n]*pkg=" + re.escape(PKG) + r"[^\n]*", t)
+          def notif_sig():
+              t = notif_dump(); i = t.find("pkg=" + PKG)
+              return re.findall(r"(?:creationTime|mPostTime|postTime|when)=\d+", t[i:i+4000])[:4], re.findall(r"android.text=String \(([^)]*)\)", t[i:i+4000])[:1]
           sh("adb shell input keyevent KEYCODE_HOME")
           sh("adb shell dumpsys battery unplug")
           sh("adb shell input keyevent KEYCODE_SLEEP"); time.sleep(3)
           log("SCREEN", sh("adb shell dumpsys power | grep -E 'mWakefulness=|Display Power'").strip())
           log("DOZE enable", sh("adb shell dumpsys deviceidle enable deep").strip(), sh("adb shell dumpsys deviceidle force-idle").strip())
           fired = None
-          for i in range(64):
+          for i in range(50):
               time.sleep(30)
               if posted():
                   fired = now_ms(); log("FIRED after", fired - t_armed, "s"); break
               if i % 4 == 0: log("waiting", (i+1)*30, "s; idle:", sh("adb shell dumpsys deviceidle get deep").strip())
-          log("RESULT fired_screen_off_doze:", fired is not None, "elapsed_s:", (fired - t_armed) if fired else None)
+          log("RESULT first_fire_no_exact_permission:", fired is not None, "elapsed_s:", (fired - t_armed) if fired else None)
+          sig1 = notif_sig(); log("NOTIF1 sig", sig1)
           log("NOTIF dump:", "\n".join([l for l in notif_dump().splitlines() if PKG in l or "android.title" in l or "android.text" in l][:12]))
           log("REARMED after fire:", has_alarm())
+          log("ALARMS after fire1:", fire_stats())
+          # second fire: keep doze forced, wait for the next interval; detect via changed signature or alarm stats
+          n_before = sh("adb shell dumpsys alarm | grep -A12 'Alarm Stats' | head -30")
+          fired2 = None; t2 = now_ms()
+          for i in range(40):
+              time.sleep(30)
+              s2 = notif_sig()
+              if s2 != sig1:
+                  fired2 = now_ms(); log("FIRED2 after", fired2 - t2, "s since fire1; sig", s2); break
+              if i % 4 == 0: log("waiting2", (i+1)*30, "s")
+          log("RESULT second_fire_detected:", fired2 is not None, "elapsed_since_fire1_s:", (fired2 - t2) if fired2 else None)
+          log("ALARM STATS", sh("adb shell dumpsys alarm | grep -B1 -A6 'com.instinct.mushaf' | head -60")[:3000])
+          log("REARMED after fire2:", has_alarm())
           sh("adb shell dumpsys deviceidle unforce"); sh("adb shell dumpsys battery reset")
           sh("adb shell input keyevent KEYCODE_WAKEUP"); sh("adb shell wm dismiss-keyguard"); time.sleep(3)
           sh("adb shell cmd statusbar expand-notifications"); time.sleep(3)
           d = u2.connect(); shot(d, "06_notification_shade")
           sh("adb shell cmd statusbar collapse")
+          # watchdog: force-stop drops every alarm; the watchdog receiver must bring the reminder back
+          sh("adb shell am force-stop " + PKG); time.sleep(3)
+          log("AFTER force-stop alarm present:", has_alarm())
+          log("ROOT", sh("adb root").strip()); time.sleep(3); sh("adb wait-for-device", 60)
+          out = sh("adb shell am broadcast --include-stopped-packages -a com.instinct.mushaf.DHIKR_WATCHDOG -n com.instinct.mushaf/.DhikrWatchdogReceiver")
+          log("WATCHDOG broadcast:", out.strip()[:300]); time.sleep(4)
+          log("RESULT watchdog_rearmed_cleared_schedule:", has_alarm())
+          log("WATCHDOG dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A5 'DHIKR'")[:1500])
           # reboot re-arm (app not opened after boot)
           log("PRE_REBOOT alarm:", has_alarm())
           sh("adb reboot"); time.sleep(20); sh("adb wait-for-device", 180)
@@ -132,7 +169,7 @@ jobs:
           time.sleep(45)
           log("POST_REBOOT boot_completed:", sh("adb shell getprop sys.boot_completed").strip())
           log("RESULT rearmed_after_reboot_without_opening_app:", has_alarm())
-          log("POST_REBOOT alarm dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:1200])
+          log("POST_REBOOT alarm dump:", sh("adb shell dumpsys alarm | grep -i -B2 -A6 'DHIKR'")[:1500])
           log("DONE")
           PY
       - name: Emulator dhikr test
