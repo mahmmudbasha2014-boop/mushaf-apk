@@ -66,20 +66,24 @@ jobs:
                       if sel.exists(timeout=1):
                           sel.click(); print("TAPPED", w, flush=True); return w
               raise Exception("none of %s" % words)
+          def launch():
+              sh("adb shell am force-stop " + PKG)
+              sh("adb shell pm clear " + PKG) if False else None
+              sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
+              wait(12)
           sh("adb shell pm clear " + PKG)
-          sh("adb shell monkey -p %s -c android.intent.category.LAUNCHER 1" % PKG)
-          wait(20)
+          launch()
           W, H = d.window_size()
-          save("01_launch"); nodes("launch")
-          step("tap_center", lambda: d.click(0.5*W, 0.45*H)); wait(2); save("02_tap_center"); nodes("after_tap_center")
-          step("tap_text_line", lambda: d.click(0.55*W, 0.3*H)); wait(2); save("03_tap_line"); nodes("after_tap_line")
-          step("long_press", lambda: d.long_click(0.5*W, 0.4*H, 1.2)); wait(2); save("04_long_press"); nodes("after_long_press")
-          step("tafsir", lambda: tap_any(["تفسير", "التفسير"])); wait(3); save("05_tafsir"); nodes("tafsir")
-          d.press("back"); wait(2); save("06_after_back"); nodes("after_back")
-          def khatma():
-              tap_any(["المزيد"]); wait(2); save("07_more"); nodes("more")
-              tap_any(["متابعة الختمة", "الختمة", "الورد"]); wait(3)
-          step("khatma", khatma); save("08_khatma"); nodes("khatma")
+          save("01_launch")
+          d.click(0.5*W, 0.45*H); wait(2); save("02_verse_bar"); nodes("verse_bar")
+          step("tafsir", lambda: tap_any(["تفسير"])); wait(4); save("03_tafsir_sheet"); nodes("tafsir_sheet")
+          launch()
+          for tab in ["المزيد", "الأجزاء", "الصفحات", "العلامات"]:
+              launch()
+              step("tab_" + tab, lambda: d(text=tab).click()); wait(3)
+              save("04_tab_" + {"المزيد":"more","الأجزاء":"juz","الصفحات":"pages","العلامات":"marks"}[tab]); nodes("tab_" + tab)
+              step("khatma_" + tab, lambda: tap_any(["متابعة الختمة", "الختمة"])); wait(3)
+              save("05_khatma_from_" + {"المزيد":"more","الأجزاء":"juz","الصفحات":"pages","العلامات":"marks"}[tab]); nodes("khatma_from_" + tab)
           sh("adb logcat -d | grep -iE 'FATAL|AndroidRuntime' > out/crash.txt")
           print("DONE", flush=True)
           PY
