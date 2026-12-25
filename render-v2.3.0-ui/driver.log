@@ -22,7 +22,7 @@ NODES verse_bar
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:15  d=8:15 AM clk=false
+   [[158,6][249,136]] t=8:17  d=8:17 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -31,6 +31,11 @@ TAPPED تفسير
 OK tafsir
 SHOT 03_tafsir_sheet
 NODES tafsir_sheet
+   [[158,6][249,136]] t=8:17  d=8:17 AM clk=false
+   [[249,6][310,136]] t= d=Android System notification:  clk=false
+   [[883,50][924,91]] t= d=Wifi signal full. clk=false
+   [[924,40][965,101]] t= d=Phone signal full. clk=false
+   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
    [[49,1405][1031,1461]] t=التفسير الميسّر d= clk=false
    [[49,1461][1031,1541]] t=سورة ٱلْفَاتِحَةِ - الآية ٢ d= clk=false
    [[49,1541][1031,1645]] t=﴿ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ﴾ d= clk=false
@@ -39,11 +44,6 @@ NODES tafsir_sheet
    [[791,2047][917,2157]] t=A+ d= clk=true
    [[49,2047][791,2157]] t=إغلاق d= clk=true
    [[49,2157][1031,2225]] t=المصدر: التفسير الميسّر (tafsir 16) — api.quran.com d= clk=false
-   [[158,6][249,136]] t=8:15  d=8:15 AM clk=false
-   [[249,6][310,136]] t= d=Android System notification:  clk=false
-   [[883,50][924,91]] t= d=Wifi signal full. clk=false
-   [[924,40][965,101]] t= d=Phone signal full. clk=false
-   [[982,6][1003,136]] t= d=Battery charging, 100 percent. clk=false
 OK tab_المزيد
 SHOT 04_tab_more
 NODES tab_المزيد
@@ -55,7 +55,7 @@ NODES tab_المزيد
    [[93,1337][987,1469]] t=القارئ d= clk=true
    [[93,1469][987,1601]] t=حول التطبيق d= clk=true
    [[93,1601][987,1733]] t=إيقاف إبقاء الشاشة مضاءة أثناء القراءة d= clk=true
-   [[158,6][249,136]] t=8:16  d=8:16 AM clk=false
+   [[158,6][249,136]] t=8:17  d=8:17 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -91,7 +91,7 @@ NODES khatma_from_المزيد
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:16  d=8:16 AM clk=false
+   [[158,6][249,136]] t=8:18  d=8:18 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -144,7 +144,7 @@ NODES tab_الأجزاء
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:16  d=8:16 AM clk=false
+   [[158,6][249,136]] t=8:18  d=8:18 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -197,7 +197,7 @@ NODES khatma_from_الأجزاء
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:17  d=8:17 AM clk=false
+   [[158,6][249,136]] t=8:18  d=8:18 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -247,7 +247,7 @@ NODES tab_الصفحات
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:17  d=8:17 AM clk=false
+   [[158,6][249,136]] t=8:18  d=8:18 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -297,7 +297,7 @@ NODES khatma_from_الصفحات
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:17  d=8:17 AM clk=false
+   [[158,6][249,136]] t=8:19  d=8:19 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -320,7 +320,7 @@ NODES tab_العلامات
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:17  d=8:17 AM clk=false
+   [[158,6][249,136]] t=8:19  d=8:19 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone signal full. clk=false
@@ -343,7 +343,7 @@ NODES khatma_from_العلامات
    [[270,2114][405,2274]] t=العلامات d= clk=true
    [[135,2114][270,2274]] t=الصفحات d= clk=true
    [[0,2114][135,2274]] t=المزيد d= clk=true
-   [[158,6][249,136]] t=8:18  d=8:18 AM clk=false
+   [[158,6][249,136]] t=8:19  d=8:19 AM clk=false
    [[249,6][310,136]] t= d=Android System notification:  clk=false
    [[883,50][924,91]] t= d=Wifi signal full. clk=false
    [[924,40][965,101]] t= d=Phone three bars. clk=false
